@@ -1,0 +1,13 @@
+sequenceDiagram
+ title REQ-FND-007 - Mengakhiri akses perwakilan secara otomatis
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Membuka daftar proxy atau mencoba menggunakan proxy
+ A->>D: Memeriksa status dan tanggal akhir masa berlaku pada perusahaan pengguna
+ alt Proxy sudah melewati masa berlaku
+  A->>D: Menonaktifkan proxy dan mencatat status serta riwayat Expired
+  A-->>U: Tidak menyediakan akses Switch User untuk proxy tersebut
+ else Proxy masih berlaku
+  A-->>U: Menampilkan akses sesuai kewenangan
+ end

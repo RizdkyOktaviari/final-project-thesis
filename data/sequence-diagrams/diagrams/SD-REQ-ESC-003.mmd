@@ -1,0 +1,23 @@
+sequenceDiagram
+ title REQ-ESC-003 - Meninjau pengajuan promosi atau transfer
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ actor OD as Organization Development
+ actor HR as HR Admin
+ actor AP as Approver
+ U->>A: Mengajukan perubahan promosi atau transfer
+ A->>D: Menyimpan pengajuan dan menetapkan tahap pemeriksaan OD
+ A-->>OD: Menampilkan pengajuan untuk ditinjau
+ OD->>A: Meninjau posisi, atasan, Position Description dan CAM yang tersedia
+ opt OD memperbaiki data yang diizinkan
+  OD->>A: Mengubah posisi atau mengganti Position Description atau CAM
+  A->>D: Memeriksa dan menyimpan hasil perbaikan
+ end
+ OD->>A: Menyelesaikan pemeriksaan
+ A->>D: Mencatat hasil peninjauan OD
+ A-->>HR: Meneruskan pengajuan untuk pemeriksaan HR
+ HR->>A: Meninjau dan memilih pemberi persetujuan secara berurutan
+ HR->>A: Meneruskan pengajuan
+ A->>D: Menyimpan alur persetujuan
+ A-->>AP: Menampilkan tugas persetujuan sesuai urutan yang berlaku

@@ -1,0 +1,11 @@
+sequenceDiagram
+ title KON-POS-003 - Referensi posisi bagi modul lain
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Position
+ U->>A: Memilih posisi pada pengajuan perubahan status pegawai
+ A->>D: Mengambil data posisi yang tersedia
+ A-->>U: Menampilkan pilihan posisi sesuai ketentuan
+ U->>A: Mengirim pengajuan dengan posisi yang dipilih
+ A->>D: Memeriksa keberadaan, status dan masa berlaku posisi
+ A-->>U: Menampilkan hasil pemeriksaan

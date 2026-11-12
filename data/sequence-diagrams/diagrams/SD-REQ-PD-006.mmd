@@ -1,0 +1,17 @@
+sequenceDiagram
+ title REQ-PD-006 - Menentukan kelayakan tanggungan saat pemeriksaan
+ actor U as HR Compensation & Benefit
+ actor E as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ E->>A: Mengajukan perubahan tanggungan dan dokumen pendukung
+ A->>D: Menyimpan pengajuan untuk pemeriksaan
+ U->>A: Membuka pengajuan dan menentukan kelayakan tanggungan
+ A->>D: Memeriksa kewenangan serta tahap persetujuan
+ alt Kelayakan belum ditentukan
+  A-->>U: Meminta keputusan kelayakan sebelum persetujuan
+ else Kelayakan telah ditentukan
+  U->>A: Menyetujui perubahan tanggungan
+  A->>D: Mencatat keputusan kelayakan dan persetujuan
+  A-->>U: Menampilkan hasil persetujuan
+ end

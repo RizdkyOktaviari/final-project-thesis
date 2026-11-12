@@ -1,0 +1,39 @@
+sequenceDiagram
+ title REQ-ESC-001 - Membuat pengajuan perubahan status
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ U->>A: Memilih pegawai dan jenis perubahan, lalu mengisi formulir ESC
+ A->>D: Memeriksa kewenangan dan data pegawai
+ opt User memilih menyimpan untuk dilanjutkan nanti
+  U->>A: Menyimpan pengajuan sebagai draf
+  A->>D: Menyimpan draf dan rincian pengajuan
+  A-->>U: Menampilkan draf ESC
+  U->>A: Membuka kembali draf untuk melanjutkan pengajuan
+ end
+ U->>A: Melampirkan Position Description dan CAM bila diperlukan
+ A->>A: Memeriksa format dan isi berkas PDF
+ alt Lampiran bukan PDF yang valid
+  A-->>U: Menolak lampiran dan meminta berkas PDF
+ else Lampiran valid
+  A->>D: Menyimpan lampiran pengajuan
+  U->>A: Mengajukan ESC
+  A->>A: Memeriksa data wajib dan justifikasi
+  A->>A: Memeriksa tanggal efektif dari hari ini sampai enam bulan ke depan
+  alt Position Description belum dilampirkan
+   A-->>U: Meminta Position Description dalam format PDF
+  else Pegawai Non-Staff dan CAM belum dilampirkan
+   A-->>U: Meminta CAM dalam format PDF
+  else Contract Renewal tanpa dokumen perpanjangan kontrak
+   A-->>U: Meminta dokumen perpanjangan kontrak
+  else Lampiran wajib lengkap
+   Note over A: CAM tidak diwajibkan untuk Staff
+   A->>D: Memeriksa pengajuan aktif untuk pegawai yang sama
+   alt Ada pengajuan aktif yang sudah diajukan
+    A-->>U: Menolak pengajuan baru selama pengajuan aktif masih diproses
+   else Tidak ada pengajuan aktif
+    A->>D: Menyimpan pengajuan dan mengunci pengajuan aktif pegawai
+    A-->>U: Menampilkan status pengajuan
+   end
+  end
+ end

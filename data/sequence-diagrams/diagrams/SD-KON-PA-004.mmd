@@ -1,0 +1,16 @@
+sequenceDiagram
+ title KON-PA-004 - Membatasi akses dan merekam jejak audit
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ actor E as User
+ actor DS as Direct Supervisor
+ U->>A: Membuka riwayat penilaian dalam ruang lingkupnya
+ A->>D: Memeriksa izin dan mengambil aktivitas penilaian
+ A-->>U: Menampilkan riwayat yang diizinkan
+ E->>A: Meminta rincian riwayat penilaiannya
+ A->>D: Memeriksa tahap penilaian dan identitas pengguna
+ A-->>E: Menampilkan data sesuai tahap dan kewenangan
+ DS->>A: Meminta rincian riwayat bawahannya
+ A->>D: Memeriksa peran peninjau dan membatasi data One-Up
+ A-->>DS: Menampilkan rincian yang diizinkan

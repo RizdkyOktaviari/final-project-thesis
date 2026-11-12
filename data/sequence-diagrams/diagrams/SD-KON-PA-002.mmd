@@ -1,0 +1,21 @@
+sequenceDiagram
+ title KON-PA-002 - Menyediakan data penilaian
+ actor U as User
+ actor P as Approver
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ U->>A: Membuka formulir penilaian diri
+ A->>D: Mengambil bagian formulir dan skala penilaian dari templat
+ A-->>U: Menampilkan pilihan nilai dan kolom penilaian
+ U->>A: Mengisi nilai serta komentar pada bagian yang tersedia
+ opt Menyimpan sebagai draf
+  A->>D: Menyimpan perubahan tanpa memajukan tahap
+ end
+ U->>A: Mengajukan penilaian
+ A->>A: Memeriksa kelengkapan sesuai aturan templat
+ alt Belum lengkap
+  A-->>U: Menampilkan data yang perlu dilengkapi
+ else Lengkap
+  A->>D: Menyimpan pengajuan dan melanjutkan tahap peninjauan
+  A-->>P: Menyediakan penilaian untuk ditinjau
+ end

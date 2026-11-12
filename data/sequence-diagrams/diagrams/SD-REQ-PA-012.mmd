@@ -1,0 +1,9 @@
+sequenceDiagram
+ title REQ-PA-012 - Menangani perubahan status karyawan
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ U->>A: Membuka peserta periode penilaian
+ A->>D: Mengambil data peserta dan status keikutsertaan
+ A-->>U: Menampilkan informasi peserta yang tersedia
+ Note over A,D: Penanda transfer dan penggantian peninjau otomatis belum dibuktikan dalam penelusuran saat ini.

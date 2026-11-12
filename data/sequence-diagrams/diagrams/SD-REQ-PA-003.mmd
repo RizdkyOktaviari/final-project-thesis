@@ -1,0 +1,24 @@
+sequenceDiagram
+ title REQ-PA-003 - Meninjau penilaian oleh atasan langsung
+ actor U as Direct Supervisor
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ actor E as Employee
+ actor O as One-Up Supervisor
+ U->>A: Membuka penilaian bawahan yang menjadi tugasnya
+ A->>D: Memeriksa penugasan dan mengambil penilaian yang boleh dilihat
+ A-->>U: Menampilkan penilaian untuk ditinjau
+ Note over A,U: Penilaian One-Up tidak ditampilkan kepada Direct Supervisor
+ U->>A: Mengisi nilai dan komentar peninjauan
+ opt Menyimpan peninjauan sebagai draf
+  A->>D: Menyimpan perubahan tanpa memajukan tahap
+ end
+ alt Peninjauan dikembalikan
+  U->>A: Mengirim Send Back dengan alasan
+  A->>D: Mencatat pengembalian untuk perbaikan
+  A-->>E: Menyediakan penilaian yang dikembalikan
+ else Peninjauan diajukan
+  U->>A: Mengajukan hasil peninjauan
+  A->>D: Memeriksa kelengkapan dan menyimpan keputusan
+  A-->>O: Menyediakan tugas berikutnya bila alur menggunakan One-Up
+ end

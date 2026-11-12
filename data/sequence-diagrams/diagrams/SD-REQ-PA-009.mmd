@@ -1,0 +1,9 @@
+sequenceDiagram
+ title REQ-PA-009 - Menyesuaikan nilai akhir secara individual
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ U->>A: Membuka hasil normalisasi dan riwayat penilaian
+ A->>D: Memeriksa kewenangan dan mengambil data yang tersedia
+ A-->>U: Menampilkan hasil dan riwayat penyesuaian yang tersedia
+ Note over A,D: Implementasi tindakan mengubah nilai individual belum ditemukan dalam penelusuran saat ini.

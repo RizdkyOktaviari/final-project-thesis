@@ -1,0 +1,11 @@
+sequenceDiagram
+ title KON-POS-002 - Riwayat perubahan dan jejak audit
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Position
+ U->>A: Menyimpan perubahan posisi
+ A->>D: Menyimpan data posisi dan mencatat perubahan pada audit
+ U->>A: Membuka riwayat posisi
+ A->>D: Mengambil catatan audit posisi berdasarkan waktu
+ A-->>U: Menampilkan daftar dan rincian perubahan yang tersedia
+ Note over A,D: Riwayat audit tersedia; rekonstruksi penuh hierarki historis memerlukan pemeriksaan lebih lanjut.

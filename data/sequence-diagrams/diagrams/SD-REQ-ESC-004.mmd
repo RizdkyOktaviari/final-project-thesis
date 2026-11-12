@@ -1,0 +1,30 @@
+sequenceDiagram
+ title REQ-ESC-004 - Mengembalikan, memperbaiki, dan mengajukan ulang ESC
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ actor OD as Organization Development
+ actor HR as HR Admin
+ actor AP as Approver
+ alt Dikembalikan pada tahap pemeriksaan OD atau HR
+  alt Pemeriksaan OD
+   OD->>A: Mengembalikan pengajuan dengan komentar
+  else Pemeriksaan HR
+   HR->>A: Mengembalikan pengajuan dengan komentar
+  end
+  A->>D: Mencatat pengembalian dan menandai perlu revisi
+  A-->>U: Memberitahukan pengajuan perlu diperbaiki
+  U->>A: Memperbaiki dan mengajukan ulang ESC
+  A->>D: Memeriksa bahwa pengguna adalah pengaju dan data revisi memenuhi ketentuan
+  A->>D: Menyimpan revisi dan menentukan tahap berikutnya
+  alt Dikembalikan OD dan jenis tetap promosi atau transfer
+   A-->>OD: Mengembalikan pengajuan untuk pemeriksaan OD
+  else Pengajuan kembali melalui HR
+   A-->>HR: Meneruskan pengajuan untuk pemeriksaan HR
+  end
+ else Dikembalikan pada persetujuan formal
+  AP->>A: Mengembalikan pengajuan dengan komentar
+  A->>D: Mencatat keputusan dan membuka kembali pemeriksaan HR
+  A-->>HR: Meneruskan pengajuan untuk ditinjau kembali
+  Note over A,HR: Posisi, departemen dan atasan yang telah ditinjau OD tidak dapat diubah melalui jalur kembali ke HR ini
+ end

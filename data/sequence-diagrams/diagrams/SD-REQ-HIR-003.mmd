@@ -1,0 +1,18 @@
+sequenceDiagram
+ title REQ-HIR-003 - Memperbaiki atau menarik RTE yang dikembalikan
+actor AP as Pemeriksa atau Approver
+actor DH as Department Head
+actor HR as HR Recruitment
+participant A as HRIS
+AP->>A: Mengembalikan RTE untuk perbaikan
+A-->>DH: Mengirim notifikasi Send Back
+DH->>A: Membuka dan memperbaiki pengajuan
+alt Submit kembali
+ DH->>A: Mengirim kembali dokumen RTE dan Position Description
+ A-->>DH: Menampilkan pengajuan untuk diproses ulang
+else Withdraw
+ DH->>A: Menarik pengajuan
+ A->>A: Mengubah status menjadi Withdrawn dan mencatat aktivitas
+ A-->>HR: Mengirim notifikasi penarikan
+ A-->>DH: Menampilkan proses telah berakhir
+end

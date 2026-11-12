@@ -1,0 +1,14 @@
+sequenceDiagram
+ title REQ-HIR-012 - Menyelesaikan hasil evaluasi masa percobaan
+actor HCM as Senior Manager HCM
+actor HR as HR Recruitment
+actor DH as Department Head
+actor E as Employee
+participant A as HRIS
+HCM->>A: Mengirim hasil tinjauan dan umpan balik terakhir
+A-->>HR: Mengirim notifikasi penyelesaian tinjauan
+HR->>A: Menerima dan mengompilasi hasil
+HR->>A: Mengunduh templat dan membuat surat pemberitahuan
+A-->>HR: Menyediakan surat hasil probation
+HR->>DH: Mengirim email hasil evaluasi
+DH->>E: Mendistribusikan surat pemberitahuan

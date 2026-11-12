@@ -1,0 +1,11 @@
+sequenceDiagram
+ title KON-GM-001 - Menggunakan perspektif KPI
+ actor U as Employee
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Membuka formulir goal plan
+ A->>D: Mengambil templat, kategori pegawai dan perspektif yang berlaku
+ A-->>U: Menampilkan perspektif yang tersedia
+ U->>A: Memilih perspektif dan mengisi KPI
+ A->>D: Memeriksa aturan kategori dan menyimpan KPI yang memenuhi ketentuan
+ A-->>U: Menampilkan hasil penyimpanan

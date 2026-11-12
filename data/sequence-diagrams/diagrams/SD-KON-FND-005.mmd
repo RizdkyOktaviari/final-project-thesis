@@ -1,0 +1,17 @@
+sequenceDiagram
+ title KON-FND-005 - Tanggung jawab lintas modul dan migrasi
+ actor U as Administrator
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Menjalankan transaksi pada modul yang menggunakan layanan bersama
+ A->>D: Memeriksa perusahaan dan kewenangan yang berlaku
+ opt Transaksi memerlukan persetujuan
+  A->>D: Mengambil konfigurasi persetujuan sesuai proses
+ end
+ A->>D: Menyimpan transaksi dan riwayat yang terkait
+ A-->>U: Menampilkan hasil sesuai kewenangan pengguna
+ opt Administrator menjalankan migrasi
+  U->>A: Memilih sumber dan konfigurasi migrasi
+  A->>D: Memproses data sesuai konfigurasi dan mencatat hasil
+  A-->>U: Menampilkan status proses migrasi
+ end

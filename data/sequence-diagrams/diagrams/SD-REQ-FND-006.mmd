@@ -1,0 +1,14 @@
+sequenceDiagram
+ title REQ-FND-006 - Mencabut akses perwakilan
+ actor U as User yang Diwakili
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Memilih Revoke Access pada proxy yang disetujui
+ A->>D: Memeriksa identitas pengguna, perusahaan dan status proxy
+ alt Tindakan tidak diizinkan
+  A-->>U: Menolak pencabutan dan menampilkan alasan
+ else Tindakan diizinkan
+  A->>D: Menonaktifkan proxy dan mencatat status serta riwayat pencabutan
+  Note over A,D: Proxy yang dicabut tidak lagi memenuhi syarat untuk Switch User
+  A-->>U: Menampilkan hasil pencabutan akses
+ end

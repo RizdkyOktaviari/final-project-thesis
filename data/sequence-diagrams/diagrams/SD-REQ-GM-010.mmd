@@ -1,0 +1,12 @@
+sequenceDiagram
+ title REQ-GM-010 - Mengirim notifikasi tindakan KPI
+ actor U as Employee
+ actor P as Approver
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Mengajukan atau mengajukan ulang goal plan
+ A->>D: Menyimpan tindakan dan status goal plan
+ A-->>P: Mengirim notifikasi tugas sesuai konfigurasi
+ P->>A: Menyetujui atau mengembalikan goal plan
+ A->>D: Mencatat keputusan dan tahap berikutnya
+ A-->>U: Mengirim pemberitahuan sesuai peristiwa dan konfigurasi

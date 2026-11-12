@@ -1,0 +1,17 @@
+{
+  "id": "SD-GMA-02",
+  "requirement_ids": [
+    "REQ-GMA-003"
+  ],
+  "requirement_files": [
+    "data/requirements text/09-pmgm-goal-management-addendum.md"
+  ],
+  "diagram_file": "data/sequence-diagrams/diagrams/SD-GMA-02.mmd",
+  "contract": {
+    "scope_complete": false,
+    "allow_technical_refinement": true,
+    "closed_world": false,
+    "ordering": "shared_lifeline",
+    "assumptions": []
+  }
+}

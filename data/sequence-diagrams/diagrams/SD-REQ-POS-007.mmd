@@ -1,0 +1,12 @@
+sequenceDiagram
+ title REQ-POS-007 - Mengimpor data posisi dan mengekspor bagan
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Position
+ U->>A: Membuka bagan posisi yang dapat diakses
+ A->>D: Mengambil data posisi untuk bagan
+ A-->>U: Menampilkan bagan posisi
+ U->>A: Memilih ekspor bagan
+ A->>A: Menyiapkan bagan dalam format PDF
+ A-->>U: Menyediakan file PDF untuk diunduh
+ Note over U,A: Ekspor PNG dan impor massal posisi belum dibuktikan pada alur bagan yang ditelusuri.

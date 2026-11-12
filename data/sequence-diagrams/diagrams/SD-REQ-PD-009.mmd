@@ -1,0 +1,9 @@
+sequenceDiagram
+ title REQ-PD-009 - Melihat status dan riwayat perubahan
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Membuka status atau riwayat perubahan data pribadi
+ A->>D: Memeriksa identitas, perusahaan dan hak akses
+ A->>D: Mengambil pengajuan, status serta riwayat yang diizinkan
+ A-->>U: Menampilkan status dan rincian riwayat yang tersedia

@@ -1,0 +1,9 @@
+sequenceDiagram
+ title REQ-PA-011 - Mengakses dan mengekspor laporan penilaian
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ U->>A: Membuka daftar penilaian yang dapat diakses
+ A->>D: Memeriksa ruang lingkup dan mengambil data penilaian
+ A-->>U: Menampilkan daftar penilaian yang tersedia
+ Note over U,A: Ekspor laporan akhir PA belum ditemukan dalam penelusuran; ekspor normalisasi departemen merupakan proses terpisah.

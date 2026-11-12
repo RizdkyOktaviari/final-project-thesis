@@ -1,0 +1,20 @@
+sequenceDiagram
+ title REQ-GM-006 - Melakukan peninjauan akhir oleh OD
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ actor E as User
+ U->>A: Membuka goal plan pada tahap peninjauan OD
+ A->>D: Memeriksa penugasan dan mengambil rincian KPI
+ A-->>U: Menampilkan goal plan untuk ditinjau
+ alt KPI sesuai
+  U->>A: Menyelesaikan peninjauan goal plan
+  A->>D: Memeriksa status dan menyimpan penyelesaian
+  A-->>U: Menampilkan hasil peninjauan
+ else KPI perlu diperbaiki
+  U->>A: Mengembalikan goal plan dengan catatan revisi
+  A->>D: Mencatat pengembalian dan status revisi
+  A-->>E: Menyediakan goal plan untuk diperbaiki
+  E->>A: Memperbaiki dan mengajukan ulang goal plan
+  A->>D: Menyimpan pengajuan ulang dan melanjutkan alur yang berlaku
+ end

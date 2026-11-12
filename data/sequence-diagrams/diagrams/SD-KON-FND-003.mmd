@@ -1,0 +1,17 @@
+sequenceDiagram
+ title KON-FND-003 - Perlindungan data pribadi dan sensitif
+ actor U as Administrator
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Mengirim perubahan pada kolom data rahasia yang didukung
+ A->>A: Mengenkripsi nilai kolom rahasia yang didukung sebelum disimpan
+ A->>D: Menyimpan nilai yang telah dilindungi
+ U->>A: Meminta data rahasia
+ A->>A: Memeriksa kewenangan membaca kolom tersebut
+ alt Pengguna berwenang
+  A->>D: Mengambil nilai terlindungi
+  A->>A: Membuka perlindungan nilai sesuai izin
+  A-->>U: Menampilkan nilai yang diizinkan
+ else Pengguna tidak berwenang
+  A-->>U: Menampilkan nilai tersamar
+ end

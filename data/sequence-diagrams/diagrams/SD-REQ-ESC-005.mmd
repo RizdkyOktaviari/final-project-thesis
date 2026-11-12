@@ -1,0 +1,28 @@
+sequenceDiagram
+ title REQ-ESC-005 - Menyetujui pengajuan secara berjenjang
+ actor U as Approver
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ actor P as Approver Berikutnya
+ U->>A: Membuka pengajuan ESC yang menunggu persetujuan
+ A->>D: Memeriksa penugasan dan ruang lingkup akses
+ alt Approver tidak berwenang atau tahap tidak aktif
+  A-->>U: Menolak akses atau tindakan persetujuan
+ else Approver berwenang
+  A-->>U: Menampilkan rincian pengajuan
+  U->>A: Menyetujui pengajuan dengan komentar opsional
+  A->>D: Memeriksa tahap persetujuan dan tanggal efektif
+  alt Tahap terakhir dan tanggal efektif sudah lewat
+   A-->>U: Meminta pengajuan dikembalikan untuk perbaikan
+  else Persetujuan dapat diproses
+   A->>D: Mencatat keputusan dan komentar
+   alt Masih ada tahap persetujuan berikutnya
+    A->>D: Melanjutkan ke tahap berikutnya
+    A-->>P: Mengirim notifikasi persetujuan
+   else Seluruh tahap persetujuan selesai
+    A->>D: Menyimpan status disetujui
+    Note over A,D: Penerapan data mengikuti tanggal efektif setelah persetujuan akhir
+   end
+   A-->>U: Menampilkan hasil persetujuan
+  end
+ end

@@ -1,0 +1,15 @@
+sequenceDiagram
+ title REQ-ORG-005 - Menyediakan referensi organisasi dan mencerminkan perubahan ESC
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Struktur Organisasi
+ actor E as User
+ U->>A: Membuka data unit organisasi
+ A->>D: Mengambil struktur dan unit yang tersedia
+ A-->>U: Menampilkan informasi organisasi sesuai akses
+ opt Perubahan ESC telah disetujui dan berlaku
+  A->>D: Memperbarui data pekerjaan pegawai sesuai perubahan ESC
+ end
+ E->>A: Membuka bagan organisasi pegawai
+ A->>D: Mengambil data pekerjaan dan hubungan posisi yang tersedia
+ A-->>E: Menampilkan bagan berdasarkan data yang diambil

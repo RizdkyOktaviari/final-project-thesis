@@ -1,0 +1,20 @@
+sequenceDiagram
+ title REQ-PA-010 - Memfinalisasi hasil penilaian
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ U->>A: Meminta finalisasi kelompok normalisasi
+ A->>D: Memeriksa kewenangan, status kelompok dan proses yang masih berjalan
+ alt Kelompok berubah atau proses lain masih berjalan
+  A-->>U: Menolak finalisasi dan menampilkan alasan
+ else Kelompok siap diproses
+  A->>D: Mencatat permintaan finalisasi dan status proses
+  A->>D: Memeriksa kelengkapan hasil departemen
+  alt Hasil belum memenuhi ketentuan
+   A->>D: Mencatat kegagalan finalisasi
+   A-->>U: Menampilkan hasil pemeriksaan
+  else Hasil memenuhi ketentuan
+   A->>D: Menyelesaikan finalisasi hasil penilaian
+   A-->>U: Menampilkan status proses
+  end
+ end

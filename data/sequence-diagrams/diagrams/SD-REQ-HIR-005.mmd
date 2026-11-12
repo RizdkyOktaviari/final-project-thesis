@@ -1,0 +1,22 @@
+sequenceDiagram
+ title REQ-HIR-005 - Menyetujui SBU dan membuat surat penawaran
+actor HR as HR Recruitment
+actor HCM as Senior Manager HCM
+actor DHC as Director of HC
+actor BU as Senior Manager Business Unit
+actor OPS as Kepala Operasional atau Divisi atau Teknis
+actor DIC as Director in Charge
+participant A as HRIS
+A-->>HCM: Menampilkan usulan SBU untuk ditinjau
+HCM->>A: Menyetujui
+A-->>DHC: Meminta persetujuan
+DHC->>A: Menyetujui
+A-->>BU: Meminta persetujuan
+BU->>A: Menyetujui
+A-->>OPS: Meminta persetujuan
+OPS->>A: Menyetujui
+A-->>DIC: Meminta persetujuan
+DIC->>A: Menyetujui
+A-->>HR: Memberitahukan seluruh persetujuan selesai
+HR->>A: Membuat surat penawaran
+A-->>HR: Menampilkan surat penawaran dan menyelesaikan proses SBU

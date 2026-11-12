@@ -1,0 +1,21 @@
+sequenceDiagram
+ title REQ-GM-005 - Meninjau KPI oleh atasan langsung
+ actor U as Direct Supervisor
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ actor E as User
+ actor OD as Organization Development
+ U->>A: Membuka goal plan bawahan untuk ditinjau
+ A->>D: Memeriksa penugasan dan mengambil rincian KPI
+ A-->>U: Menampilkan goal plan yang dapat ditinjau
+ alt KPI sesuai
+  U->>A: Menyetujui goal plan
+  A->>D: Mencatat keputusan dan melanjutkan alur
+  A-->>OD: Menyediakan goal plan untuk tahap berikutnya
+ else KPI perlu diperbaiki
+  U->>A: Mengembalikan goal plan dengan catatan revisi
+  A->>D: Mencatat pengembalian dan status revisi
+  A-->>E: Menyediakan goal plan untuk diperbaiki
+  E->>A: Memperbaiki dan mengajukan ulang goal plan
+  A->>D: Menyimpan pengajuan ulang dan melanjutkan alur
+ end

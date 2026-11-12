@@ -1,0 +1,24 @@
+sequenceDiagram
+ title REQ-PA-004 - Menyelesaikan peninjauan oleh One-Up Supervisor
+ actor U as One-Up Supervisor
+ actor E as Employee
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ U->>A: Membuka penilaian yang menjadi tugas One-Up
+ A->>D: Memeriksa penugasan dan mengambil hasil penilaian sebelumnya
+ A-->>U: Menampilkan penilaian untuk ditinjau
+ U->>A: Mengisi nilai dan komentar peninjauan
+ opt Menyimpan untuk dilanjutkan nanti
+  U->>A: Menyimpan draf peninjauan
+  A->>D: Menyimpan perubahan tanpa memajukan tahap
+ end
+ alt Penilaian perlu dikembalikan
+  U->>A: Mengirim Send Back dengan alasan
+  A->>D: Mencatat pengembalian
+  A-->>E: Menyediakan penilaian untuk perbaikan
+ else Peninjauan diajukan
+  U->>A: Mengajukan hasil peninjauan
+  A->>D: Memeriksa kelengkapan dan menyimpan keputusan
+  A->>D: Memperbarui tahap penilaian sesuai alur
+  A-->>U: Menampilkan hasil pengajuan
+ end

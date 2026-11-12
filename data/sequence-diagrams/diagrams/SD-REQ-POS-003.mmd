@@ -1,0 +1,17 @@
+sequenceDiagram
+ title REQ-POS-003 - Memperbarui posisi dan hubungan pelaporannya
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Position
+ U->>A: Memilih posisi untuk diubah
+ A->>D: Mengambil rincian posisi yang tersimpan
+ A-->>U: Menampilkan formulir perubahan posisi
+ U->>A: Mengubah atribut posisi atau posisi induk
+ A->>D: Memeriksa kode unik, unit organisasi dan posisi induk
+ A->>A: Memeriksa isian wajib dan tanggal berlaku
+ alt Data tidak memenuhi ketentuan
+  A-->>U: Menampilkan kesalahan untuk diperbaiki
+ else Data memenuhi ketentuan
+  A->>D: Menyimpan perubahan posisi
+  A-->>U: Menampilkan hasil perubahan
+ end

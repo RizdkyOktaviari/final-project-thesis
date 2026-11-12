@@ -1,0 +1,23 @@
+sequenceDiagram
+ title REQ-ESC-012 - Menerapkan perubahan yang telah disetujui
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ participant E as Basis Data Karyawan
+ participant P as PMGM
+ A->>D: Memeriksa persetujuan akhir dan tanggal efektif pengajuan
+ alt Persetujuan belum selesai atau tanggal efektif belum tiba
+  A->>D: Menunggu hingga pengajuan memenuhi syarat
+ else Persetujuan selesai dan tanggal efektif berlaku
+  A->>D: Mengambil revisi yang disetujui dan memeriksa data terbaru
+  alt Data tidak dapat diterapkan dengan aman
+   A->>D: Mencatat kegagalan penerapan
+  else Data valid
+   A->>E: Memperbarui posisi, departemen, atasan, roster, shift atau kompensasi sesuai revisi
+   opt Posisi berubah
+    A->>D: Mencatat peristiwa perubahan posisi untuk PMGM
+    Note over D,P: Catatan perubahan posisi tersedia untuk proses PMGM
+   end
+   A->>D: Mencatat penerapan revisi berhasil
+   A->>D: Melepaskan penguncian pengajuan aktif pegawai
+  end
+ end

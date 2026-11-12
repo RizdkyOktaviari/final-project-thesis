@@ -1,0 +1,13 @@
+sequenceDiagram
+ title REQ-BR-012 - Mengingatkan peninjau klaim yang tertunda
+ actor U as HR Compensation & Benefit
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ A->>D: Memeriksa klaim Submitted atau Waiting Approval pada perusahaan terkait
+ A->>A: Menghitung hari kerja sejak perubahan terakhir dan memeriksa ambang pengingat
+ alt Ada klaim yang melewati batas dan penerima tersedia
+  A-->>U: Mengirim ringkasan pengingat melalui email atau aplikasi sesuai konfigurasi
+ else Tidak ada klaim atau penerima yang memenuhi ketentuan
+  A->>A: Tidak mengirim pengingat
+ end
+ Note over A,D: Ambang bawaan tiga hari kerja dapat dikonfigurasi; pengingat dikirim saat jumlah hari melampaui ambang.

@@ -1,0 +1,24 @@
+sequenceDiagram
+ title REQ-FND-003 - Menyetujui atau menolak akses perwakilan
+ actor U as User yang Diwakili
+ actor P as Pemohon
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Membuka rincian permintaan proxy
+ A->>D: Memeriksa identitas pengguna dan status pengajuan
+ alt Pengguna tidak berwenang atau pengajuan tidak menunggu keputusan
+  A-->>U: Menolak tindakan dan menampilkan alasan
+ else Pengajuan dapat diputuskan
+  alt Pengguna menyetujui
+   U->>A: Menyetujui permintaan proxy
+   A->>D: Menyimpan status disetujui dan menandai akses aktif
+   Note over A,D: Penggunaan proxy tetap menunggu awal masa berlaku dan berhenti setelah masa berakhir
+  else Pengguna menolak
+   U->>A: Menolak permintaan proxy
+   A->>D: Menyimpan status ditolak dan menjaga proxy tidak aktif
+  end
+  A->>D: Mencatat keputusan dalam riwayat
+  A-->>U: Menampilkan hasil keputusan
+  P->>A: Membuka daftar permintaan proxy
+  A-->>P: Menampilkan status permintaan
+ end

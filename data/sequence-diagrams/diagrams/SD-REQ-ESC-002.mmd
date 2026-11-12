@@ -1,0 +1,28 @@
+sequenceDiagram
+ title REQ-ESC-002 - Menjalankan alur persetujuan standar
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ actor HR as HR Admin
+ actor AP as Approver
+ U->>A: Mengajukan ESC selain promosi atau transfer
+ A->>D: Menyimpan pengajuan dan menentukan tahap pemeriksaan HR
+ A-->>HR: Memberitahukan pengajuan yang perlu ditinjau
+ HR->>A: Memeriksa pengajuan dan memilih pemberi persetujuan secara berurutan
+ opt Menggunakan rekomendasi pemberi persetujuan
+  A-->>HR: Menampilkan rekomendasi yang tersedia
+  HR->>A: Memilih untuk menerapkan rekomendasi
+ end
+ HR->>A: Meneruskan pengajuan ke tahap persetujuan
+ A->>D: Menyimpan alur dan riwayat pemeriksaan
+ loop Setiap pemberi persetujuan pada urutan yang disiapkan HR
+  A-->>AP: Memberitahukan tugas persetujuan aktif
+  AP->>A: Meninjau pengajuan dan mengambil keputusan
+  alt Disetujui
+   A->>D: Mencatat persetujuan dan melanjutkan tahap
+  else Dikembalikan
+   A->>D: Mencatat pengembalian untuk ditinjau kembali
+   Note over A,AP: Persetujuan berikutnya menunggu proses pengembalian selesai
+  end
+ end
+ A-->>U: Menampilkan perkembangan status pengajuan

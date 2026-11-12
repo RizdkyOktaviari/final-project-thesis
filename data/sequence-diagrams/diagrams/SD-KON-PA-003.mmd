@@ -1,0 +1,14 @@
+sequenceDiagram
+ title KON-PA-003 - Menghitung ringkasan nilai
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ U->>A: Membuka ringkasan penilaian
+ A->>D: Mengambil nilai butir dan bobot bagian dari templat
+ A->>A: Menghitung rata-rata nilai setiap bagian yang dinilai
+ alt Nilai bagian atau bobot belum lengkap
+  A-->>U: Menampilkan ringkasan yang belum lengkap
+ else Nilai dan bobot tersedia
+  A->>A: Menjumlahkan nilai bagian dikalikan bobot dan membaginya dengan jumlah bobot
+  A-->>U: Menampilkan ringkasan sesuai peran dan tahap
+ end

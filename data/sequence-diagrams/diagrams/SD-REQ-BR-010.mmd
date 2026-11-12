@@ -1,0 +1,16 @@
+sequenceDiagram
+ title REQ-BR-010 - Membatalkan klaim yang telah disetujui
+ actor U as HR Admin atau Super Admin
+ actor E as User
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ U->>A: Memilih klaim yang disetujui dan mengisi alasan pembatalan
+ A->>D: Memeriksa hak akses, perusahaan dan status klaim
+ alt Tidak berwenang, alasan kosong atau klaim belum disetujui
+  A-->>U: Menolak pembatalan dan menampilkan alasan
+ else Pembatalan diizinkan
+  A->>D: Mencatat pembatalan, alasan dan identitas pelaku
+  A->>D: Mengubah status menjadi Cancelled dan melepaskan pembatas klaim
+  A-->>E: Mengirim notifikasi pembatalan beserta alasan
+  A-->>U: Menampilkan hasil pembatalan
+ end

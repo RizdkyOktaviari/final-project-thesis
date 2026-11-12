@@ -1,0 +1,15 @@
+sequenceDiagram
+ title KON-POS-001 - Identitas posisi dan validitas hierarki
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Position
+ U->>A: Mengisi atau mengubah kode, nama dan induk posisi
+ A->>D: Memeriksa keunikan kode dan keberadaan unit serta posisi induk
+ A->>A: Memastikan posisi yang diubah tidak menjadi induk bagi dirinya sendiri
+ A->>A: Memeriksa isian wajib dan rentang tanggal berlaku
+ alt Data atau referensi tidak memenuhi ketentuan
+  A-->>U: Menolak penyimpanan dan menampilkan alasan
+ else Pemeriksaan terpenuhi
+  A->>D: Menyimpan identitas dan hubungan posisi
+  A-->>U: Menampilkan hasil penyimpanan
+ end

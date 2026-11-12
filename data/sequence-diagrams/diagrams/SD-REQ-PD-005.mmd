@@ -1,0 +1,15 @@
+sequenceDiagram
+ title REQ-PD-005 - Menarik pengajuan yang dikembalikan
+ actor U as User
+ actor HR as HR Compensation & Benefit
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Memilih Withdraw pada pengajuan yang dikembalikan
+ A->>D: Memeriksa kepemilikan dan status pengajuan
+ alt Pengguna bukan pengaju atau status tidak perlu revisi
+  A-->>U: Menolak penarikan
+ else Penarikan diizinkan
+  A->>D: Menghentikan proses, mencatat penarikan dan melepas penguncian
+  A-->>HR: Mengirim notifikasi penarikan
+  A-->>U: Menampilkan status Withdrawn
+ end

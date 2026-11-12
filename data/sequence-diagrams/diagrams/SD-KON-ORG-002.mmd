@@ -1,0 +1,10 @@
+sequenceDiagram
+ title KON-ORG-002 - Prasyarat persetujuan manual
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Struktur Organisasi
+ Note over U,A: Peninjauan dan persetujuan proposal berlangsung di luar aplikasi sesuai requirement.
+ U->>A: Memasukkan perubahan unit organisasi setelah proses manual
+ A->>D: Memeriksa dan menyimpan data unit yang diubah
+ A-->>U: Menampilkan hasil penyimpanan
+ Note over A,D: Pemeriksaan bukti persetujuan manual tidak ditemukan pada perintah perubahan unit yang ditelusuri.

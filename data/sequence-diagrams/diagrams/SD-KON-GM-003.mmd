@@ -1,0 +1,17 @@
+sequenceDiagram
+ title KON-GM-003 - Membatasi akses dan menyimpan riwayat
+ actor U as Employee
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Membuka goal plan atau riwayat tindakan
+ A->>D: Memeriksa perusahaan dan ruang lingkup data pengguna
+ alt Pengguna tidak berwenang
+  A-->>U: Menolak akses
+ else Pengguna berwenang
+  A->>D: Mengambil KPI dan riwayat tindakan goal plan
+  A-->>U: Menampilkan informasi sesuai kewenangan
+  opt Pengguna melakukan tindakan yang diizinkan
+   U->>A: Menyimpan atau mengajukan perubahan
+   A->>D: Mencatat tindakan pada riwayat goal plan
+  end
+ end

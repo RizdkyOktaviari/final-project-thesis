@@ -1,0 +1,29 @@
+sequenceDiagram
+ title REQ-FND-008 - Mengonfigurasi alur persetujuan bersama
+ actor U as Administrator
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Membuat konfigurasi alur persetujuan
+ U->>A: Menyusun tahapan, urutan dan tindakan yang diizinkan
+ U->>A: Menentukan penerima berdasarkan pengguna, peran, atasan atau kepala organisasi
+ A->>D: Menyimpan konfigurasi sebagai draf
+ U->>A: Meminta publikasi konfigurasi
+ A->>D: Memeriksa kewenangan dan status konfigurasi
+ A->>A: Memvalidasi kelengkapan dan aturan tahapan
+ alt Konfigurasi tidak valid
+  A-->>U: Menampilkan kesalahan untuk diperbaiki
+ else Konfigurasi valid
+  A->>D: Mencatat publikasi konfigurasi
+  U->>A: Mengaktifkan konfigurasi yang telah dipublikasikan
+  A->>D: Menyimpan status aktif untuk digunakan proses terkait
+  A-->>U: Menampilkan hasil perubahan
+  opt Administrator menonaktifkan konfigurasi aktif
+   U->>A: Meminta penonaktifan dan mengisi alasan
+   A->>D: Memeriksa penggunaan konfigurasi
+   alt Konfigurasi masih memiliki penggunaan yang menghalangi
+    A-->>U: Menolak penonaktifan dan menampilkan alasan
+   else Konfigurasi dapat dinonaktifkan
+    A->>D: Menyimpan perubahan status dan riwayat konfigurasi
+   end
+  end
+ end

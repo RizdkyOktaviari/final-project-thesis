@@ -1,0 +1,18 @@
+sequenceDiagram
+ title KON-BR-001 - Kolom formulir bantuan pendidikan
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ U->>A: Membuka formulir bantuan pendidikan
+ A->>D: Mengambil data tanggungan dan pilihan pendidikan
+ A-->>U: Menampilkan tanggal klaim, manfaat, periode, mata uang dan status kelayakan tanggungan
+ U->>A: Memilih tanggungan
+ A-->>U: Mengisi nama, usia, tanggal lahir dan jenis kelamin dari data tanggungan
+ A-->>U: Menampilkan nilai bantuan sebagai informasi yang tidak dapat diubah
+ U->>A: Mengisi nomor identitas siswa, tingkat dan kelas pendidikan
+ U->>A: Melengkapi nama dan alamat sekolah serta keterangan
+ opt Menyertakan dokumen pendukung
+  U->>A: Memilih lampiran PDF
+ end
+ A->>D: Memeriksa dan menyimpan data sesuai ketentuan klaim
+ A-->>U: Menampilkan hasil penyimpanan

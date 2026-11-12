@@ -1,0 +1,15 @@
+sequenceDiagram
+ title KON-PA-001 - Menentukan alur peninjauan menurut kategori peserta
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ U->>A: Memilih templat dan peserta periode penilaian
+ U->>A: Menentukan alur peninjauan untuk peserta atau departemen
+ A->>D: Mengambil konfigurasi persetujuan yang tersedia
+ A->>A: Memeriksa kecocokan alur dengan peserta
+ alt Konfigurasi belum memenuhi ketentuan
+  A-->>U: Menampilkan kesalahan konfigurasi
+ else Konfigurasi memenuhi ketentuan
+  A->>D: Menyimpan alur dan peserta periode
+  A-->>U: Menampilkan hasil konfigurasi
+ end

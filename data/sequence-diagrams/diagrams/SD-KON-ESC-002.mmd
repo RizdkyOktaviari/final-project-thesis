@@ -1,0 +1,26 @@
+sequenceDiagram
+ title KON-ESC-002 - Formulir berdasarkan peran
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ actor OD as Organization Development
+ actor HR as HR Admin
+ U->>A: Membuka formulir sebagai pengaju
+ A->>D: Memeriksa peran dan tahap pengajuan
+ A-->>U: Menampilkan data dan kolom yang boleh diisi pengaju
+ U->>A: Mengisi posisi, departemen, atasan, roster atau shift dan mengirim pengajuan
+ opt Pengajuan promosi atau transfer
+  OD->>A: Membuka pengajuan pada tahap peninjauan OD
+  A->>D: Memeriksa penugasan OD dan kolom yang diizinkan
+  A-->>OD: Menampilkan data posisi, atasan dan dokumen untuk ditinjau
+ end
+ HR->>A: Membuka pengajuan pada tahap peninjauan HR
+ A->>D: Memeriksa kewenangan HR dan data yang dilindungi
+ A-->>HR: Menampilkan informasi dan tindakan sesuai kewenangan
+ opt HR mengubah usulan kompensasi
+  HR->>A: Mengisi usulan gaji dan data kompensasi yang diizinkan
+  A->>D: Memeriksa jenjang posisi untuk bonus tahunan dan tunjangan kendaraan
+  A->>A: Menghitung persentase kenaikan dari gaji lama dan gaji usulan jika tersedia
+  A-->>HR: Menampilkan rincian kompensasi sesuai hak akses
+ end
+ HR->>A: Menyiapkan daftar pemberi persetujuan

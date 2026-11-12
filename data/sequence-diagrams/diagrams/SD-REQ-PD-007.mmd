@@ -1,0 +1,15 @@
+sequenceDiagram
+ title REQ-PD-007 - Mengajukan perubahan rekening bank
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Mengisi perubahan informasi rekening bank
+ A->>D: Memeriksa perubahan pemilik atau nomor rekening yang disetujui dan telah diterapkan
+ alt Perubahan rekening telah diterapkan dalam satu tahun terakhir
+  A-->>U: Menolak pengajuan perubahan rekening
+ else Perubahan diperbolehkan
+  U->>A: Mengirim pengajuan perubahan
+  A->>D: Menyimpan permohonan untuk proses persetujuan
+  A-->>U: Menampilkan hasil pengajuan
+ end
+ Note over A,D: Pemeriksaan menggunakan satu tahun terakhir dari waktu saat ini dan mencakup perubahan rekening payroll maupun asuransi.

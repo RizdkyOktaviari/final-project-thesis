@@ -1,0 +1,20 @@
+sequenceDiagram
+ title REQ-PD-008 - Melampirkan dokumen pendukung pengajuan
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Memilih dokumen pendukung sesuai bagian yang diubah
+ Note over U,A: Dokumen yang dapat digunakan kembali dan kewajiban unggah baru bergantung pada jenis perubahan.
+ A->>A: Memeriksa jenis, format, isi dan ukuran dokumen
+ alt Dokumen tidak memenuhi ketentuan
+  A-->>U: Menolak dokumen dan menampilkan alasan
+ else Dokumen memenuhi ketentuan
+  U->>A: Mengirim pengajuan beserta dokumen
+  A->>A: Memeriksa dokumen wajib sesuai jenis perubahan
+  alt Dokumen wajib belum lengkap
+   A-->>U: Meminta dokumen yang diperlukan
+  else Dokumen lengkap
+   A->>D: Menyimpan dokumen bersama revisi pengajuan
+   A-->>U: Menampilkan hasil pengajuan
+  end
+ end

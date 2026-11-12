@@ -1,0 +1,50 @@
+sequenceDiagram
+ title REQ-ESC-011 - Memberitahukan perkembangan persetujuan
+ actor U as User
+ actor HR as HR Admin
+ actor AP as Approver
+ actor OD as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ alt Pengajuan atau pengajuan ulang dikirim
+  U->>A: Mengirim pengajuan ESC
+  A->>D: Mencatat pengajuan dan tahap berikutnya
+  alt Promosi atau transfer pada pengajuan awal
+   A-->>OD: Mengirim notifikasi pemeriksaan
+  else Pengajuan standar pada pengajuan awal
+   A-->>HR: Mengirim notifikasi pemeriksaan
+  else Pengajuan ulang
+   alt Tahap berikutnya pemeriksaan OD
+    A-->>OD: Mengirim notifikasi pemeriksaan
+   else Tahap berikutnya pemeriksaan HR
+    A-->>HR: Mengirim notifikasi pemeriksaan
+   else Tahap berikutnya persetujuan formal
+    A-->>AP: Mengirim notifikasi persetujuan
+   end
+  end
+ else Tahap persetujuan selesai
+  AP->>A: Menyetujui pengajuan
+  A->>D: Mencatat keputusan dan tahap berikutnya
+  A-->>AP: Mengirim notifikasi sesuai tahap berikutnya
+ else Persetujuan terakhir selesai
+  AP->>A: Menyetujui tahap terakhir
+  A->>D: Mencatat persetujuan akhir
+  A-->>U: Mengirim notifikasi penyelesaian sesuai konfigurasi
+  A-->>HR: Mengirim notifikasi penyelesaian
+ else Pengajuan dikembalikan
+  AP->>A: Mengembalikan pengajuan
+  A->>D: Mencatat keputusan pengembalian
+  alt Pengembalian kepada pengaju
+   A-->>U: Mengirim notifikasi perbaikan
+  else Pengembalian dari persetujuan formal
+   A-->>HR: Mengirim notifikasi pemeriksaan kembali
+  end
+  A-->>AP: Memberitahukan pemberi persetujuan yang telah menyelesaikan tahap
+ else Pengajuan ditarik
+  U->>A: Menarik pengajuan yang diizinkan
+  A-->>HR: Mengirim notifikasi sesuai konfigurasi penerima
+ end
+ opt Tugas persetujuan masih menunggu
+  A->>D: Memeriksa tahap terbuka dan ambang pengingat yang dikonfigurasi
+  A-->>AP: Mengirim pengingat email atau aplikasi kepada aktor aktif termasuk penerima delegasi
+ end

@@ -1,0 +1,12 @@
+sequenceDiagram
+ title REQ-PD-011 - Mengingatkan HR atas pengajuan yang belum diproses
+ actor U as HR Compensation & Benefit
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ A->>D: Memeriksa pengajuan yang masih menunggu pemeriksaan
+ A->>A: Memeriksa waktu tahap persetujuan dibuka
+ alt Tahap memenuhi batas tiga hari berdasarkan tanggal bisnis
+  A-->>U: Mengirim pengingat kepada peninjau aktif yang memenuhi ketentuan
+ else Belum mencapai batas pengingat
+  A->>A: Menunggu pemeriksaan berikutnya
+ end

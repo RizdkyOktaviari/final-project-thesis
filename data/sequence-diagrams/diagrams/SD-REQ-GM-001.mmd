@@ -1,0 +1,23 @@
+sequenceDiagram
+ title REQ-GM-001 - Mengatur periode dan peserta pengisian KPI
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Membuat periode pengisian KPI dan menentukan tanggal
+ U->>A: Menentukan aturan peserta dan pengecualian
+ A->>D: Mengambil data pegawai dan konfigurasi yang tersedia
+ A-->>U: Menampilkan pratinjau peserta
+ U->>A: Menyimpan dan meluncurkan periode
+ A->>A: Memeriksa konfigurasi dan peserta
+ alt Konfigurasi belum memenuhi ketentuan
+  A-->>U: Menampilkan alasan untuk diperbaiki
+ else Konfigurasi memenuhi ketentuan
+  A->>D: Menyimpan periode dan menyiapkan goal plan peserta
+  A-->>U: Menampilkan hasil peluncuran
+ end
+ opt OD menutup atau membuka kembali periode
+  U->>A: Memilih tindakan untuk periode KPI
+  A->>D: Memeriksa kewenangan dan status periode
+  A->>D: Menyimpan perubahan status periode
+  A-->>U: Menampilkan status periode
+ end

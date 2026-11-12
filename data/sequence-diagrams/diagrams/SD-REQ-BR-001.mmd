@@ -1,0 +1,26 @@
+sequenceDiagram
+ title REQ-BR-001 - Menyiapkan pengajuan bantuan pendidikan
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ U->>A: Membuka formulir bantuan pendidikan
+ A->>D: Mengambil pilihan manfaat, periode dan data tanggungan
+ A-->>U: Menampilkan tanggal klaim, manfaat, mata uang dan pilihan tanggungan
+ A-->>U: Menampilkan status kelayakan tanggungan
+ U->>A: Memilih tanggungan yang memenuhi syarat
+ A-->>U: Mengisi nama, tanggal lahir, usia dan data pendidikan yang tersedia
+ U->>A: Melengkapi rincian pendidikan yang dapat diubah
+ A-->>U: Menampilkan nilai klaim hasil perhitungan yang tidak dapat diubah
+ opt Menambahkan tanggungan lain
+  U->>A: Memilih tanggungan tambahan hingga tiga orang
+ end
+ opt User memilih menyimpan draf
+  U->>A: Menyimpan klaim sebagai draf
+  A->>D: Memeriksa data wajib, kelayakan dan duplikasi
+  alt Data tidak memenuhi ketentuan
+   A-->>U: Menampilkan alasan dan meminta perbaikan
+  else Data memenuhi ketentuan
+   A->>D: Menyimpan draf klaim
+   A-->>U: Menampilkan draf yang tersimpan
+  end
+ end

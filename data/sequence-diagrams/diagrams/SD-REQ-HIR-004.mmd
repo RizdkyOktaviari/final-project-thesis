@@ -1,0 +1,21 @@
+sequenceDiagram
+ title REQ-HIR-004 - Menyusun usulan kompensasi SBU
+actor HR as HR Recruitment
+actor HCM as Senior Manager HCM
+participant A as HRIS
+participant D as Basis Data Rekrutmen
+HR->>A: Membuka formulir SBU
+A->>D: Mengambil demografi, grade, pembanding, dan riwayat
+A-->>HR: Menampilkan informasi usulan kompensasi
+HR->>A: Mengisi penawaran dan komponen gaji manual
+opt Membutuhkan beberapa pembanding
+ HR->>A: Menambahkan pembanding internal
+end
+HR->>A: Menyiapkan alur persetujuan dan mengirim SBU
+A->>A: Memeriksa kelengkapan data wajib
+alt Data belum lengkap
+ A-->>HR: Meminta pelengkapan data
+else Data lengkap
+ A->>D: Menyimpan usulan SBU
+ A-->>HCM: Meneruskan usulan dan mengirim notifikasi
+end

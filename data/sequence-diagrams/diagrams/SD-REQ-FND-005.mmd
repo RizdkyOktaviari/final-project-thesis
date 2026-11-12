@@ -1,0 +1,14 @@
+sequenceDiagram
+ title REQ-FND-005 - Mengembalikan akses sebelum berakhir
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Memilih Return Access pada proxy yang disetujui
+ A->>D: Memeriksa identitas pengguna, perusahaan dan status proxy
+ alt Tindakan tidak diizinkan
+  A-->>U: Menolak pengembalian dan menampilkan alasan
+ else Tindakan diizinkan
+  A->>D: Menonaktifkan proxy dan mencatat status serta riwayat pengembalian
+  Note over A,D: Proxy yang dikembalikan tidak lagi memenuhi syarat untuk Switch User
+  A-->>U: Menampilkan hasil pengembalian akses
+ end

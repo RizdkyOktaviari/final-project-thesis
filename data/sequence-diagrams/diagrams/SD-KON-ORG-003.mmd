@@ -1,0 +1,17 @@
+sequenceDiagram
+ title KON-ORG-003 - Penyesuaian jalur pelaporan dan kewenangan akses
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Struktur Organisasi
+ actor E as User
+ U->>A: Meminta perubahan data organisasi
+ A->>D: Memeriksa izin perubahan unit organisasi
+ alt Tidak memiliki izin perubahan
+  A-->>U: Menolak perubahan
+ else Memiliki izin perubahan
+  A->>D: Menyimpan perubahan unit yang memenuhi validasi
+  A-->>U: Menampilkan hasil perubahan
+ end
+ E->>A: Meminta informasi organisasi
+ A->>D: Memeriksa izin membaca
+ A-->>E: Menampilkan informasi sesuai kewenangan

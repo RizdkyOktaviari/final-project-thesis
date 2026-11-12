@@ -1,0 +1,12 @@
+sequenceDiagram
+ title REQ-HIR-009 - Mendukung administrasi lanjutan karyawan baru
+actor HR as HR Recruitment
+actor CB as HR Compensation & Benefit
+actor IT as IT & System
+actor F as Finance
+participant A as HRIS
+HR->>A: Menyelesaikan pencatatan awal karyawan baru
+CB->>A: Mengisi data kompensasi dan manfaat
+IT->>A: Melakukan aktivasi data karyawan
+F->>A: Mengisi data payroll sesuai kewenangan
+A-->>HR: Menyediakan status administrasi karyawan

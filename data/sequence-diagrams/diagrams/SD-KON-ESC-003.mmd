@@ -1,0 +1,22 @@
+sequenceDiagram
+ title KON-ESC-003 - Kelengkapan dan tanggal efektif
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ U->>A: Mengisi formulir ESC dan mengajukan perubahan
+ A->>A: Memeriksa isian wajib dan justifikasi
+ A->>A: Memeriksa tanggal efektif dari hari ini sampai enam bulan ke depan
+ A->>D: Memeriksa dokumen Position Description dan kategori pegawai
+ alt Isian wajib belum lengkap atau tanggal efektif tidak sesuai
+  A-->>U: Meminta perbaikan isian atau tanggal efektif
+ else Position Description belum tersedia
+  A-->>U: Meminta lampiran Position Description
+ else Pegawai Non-Staff dan CAM belum tersedia
+  A-->>U: Meminta lampiran CAM
+ else Perpanjangan kontrak tanpa dokumen kontrak
+  A-->>U: Meminta dokumen perpanjangan kontrak
+ else Persyaratan terpenuhi
+  A->>D: Menyimpan pengajuan untuk diproses
+  A-->>U: Menampilkan hasil pengajuan
+ end
+ Note over A: Position Description dan CAM harus berupa PDF; CAM tidak wajib untuk Staff.

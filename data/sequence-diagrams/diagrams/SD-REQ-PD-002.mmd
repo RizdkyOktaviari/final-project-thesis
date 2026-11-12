@@ -1,0 +1,14 @@
+sequenceDiagram
+ title REQ-PD-002 - Membatasi pengajuan aktif pada bagian yang sama
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Mengajukan perubahan pada bagian data pribadi
+ A->>D: Memeriksa penguncian aktif pegawai untuk bagian yang dipilih
+ alt Ada pengajuan aktif pada bagian yang sama
+  A-->>U: Menolak pengajuan baru pada bagian tersebut
+ else Tidak ada penguncian pada bagian yang dipilih
+  A->>D: Menyimpan pengajuan dan mengunci bagian tersebut
+  A-->>U: Menampilkan hasil pengajuan
+ end
+ Note over A,D: Bagian lain diperiksa berdasarkan pengunciannya masing-masing. Persetujuan akhir belum melepas penguncian sampai perubahan berhasil diterapkan.

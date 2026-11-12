@@ -1,0 +1,26 @@
+sequenceDiagram
+ title KON-ESC-005 - Hak akses dan kerahasiaan
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ U->>A: Membuka rincian pengajuan atau dokumen ESC
+ A->>D: Memeriksa identitas, perusahaan, peran dan keterlibatan pengguna
+ alt Tidak berwenang mengakses pengajuan atau dokumen
+  A-->>U: Menolak akses
+ else Berwenang mengakses pengajuan
+  A->>D: Memeriksa hak untuk melihat informasi kompensasi
+  alt Memiliki hak melihat data rahasia
+   A-->>U: Menampilkan rincian sesuai hak akses
+  else Tidak memiliki hak melihat data rahasia
+   A-->>U: Menampilkan rincian tanpa mengungkap data kompensasi yang dibatasi
+  end
+  opt Pengguna meminta dokumen yang telah dibuat
+   A->>D: Memeriksa status dokumen, perusahaan dan izin unduh
+   alt Laporan individual atau ringkasan dengan kompensasi tanpa izin ekspor
+    A-->>U: Menolak unduhan dokumen
+   else Pemeriksaan dokumen dan izin berhasil
+    A->>D: Mengambil dokumen yang telah selesai
+    A-->>U: Menyediakan dokumen sesuai kewenangan
+   end
+  end
+ end

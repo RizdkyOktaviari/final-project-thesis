@@ -1,0 +1,18 @@
+sequenceDiagram
+ title REQ-BR-011 - Menelusuri riwayat dan mengekspor data klaim
+ actor U as User
+ actor HR as HR Compensation & Benefit
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ U->>A: Membuka riwayat klaim milik sendiri
+ A->>D: Memeriksa identitas dan mengambil status serta riwayat klaim
+ A-->>U: Menampilkan riwayat yang dapat diakses
+ HR->>A: Memantau klaim dan memilih periode atau tanggal persetujuan untuk ekspor
+ A->>D: Memeriksa izin dan ruang lingkup perusahaan
+ A->>D: Mengambil klaim yang telah disetujui sesuai filter
+ alt Hasil ekspor melebihi 5000 baris
+  A-->>HR: Meminta penyaringan yang lebih sempit
+ else Hasil ekspor memenuhi batas
+  A->>D: Mencatat aktivitas ekspor
+  A-->>HR: Menyediakan file Excel klaim yang disetujui sesuai hak akses
+ end

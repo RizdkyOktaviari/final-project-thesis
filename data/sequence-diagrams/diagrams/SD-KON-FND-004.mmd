@@ -1,0 +1,11 @@
+sequenceDiagram
+ title KON-FND-004 - Jejak audit yang tidak dapat diubah pengguna
+ actor U as Administrator
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Membuat, memperbarui atau menghapus data yang diaudit
+ A->>D: Menyimpan perubahan data
+ A->>D: Mencatat pengguna, aktivitas, waktu serta nilai sebelum dan sesudah perubahan
+ U->>A: Meminta riwayat audit
+ A->>D: Memeriksa kewenangan dan mengambil catatan yang tersedia
+ A-->>U: Menampilkan riwayat sesuai hak akses

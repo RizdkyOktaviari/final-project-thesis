@@ -1,0 +1,20 @@
+sequenceDiagram
+ title KON-PD-004 - Identitas nasional
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Membuka data identitas nasional
+ A->>D: Mengambil daftar identitas milik pegawai dan pilihan jenis serta negara
+ A-->>U: Menampilkan daftar identitas sesuai kewenangan
+ U->>A: Menambah atau mengubah jenis, negara, nomor identitas dan penanda utama
+ opt Melampirkan atau mengganti dokumen identitas
+  U->>A: Memilih dokumen identitas yang akan digunakan
+ end
+ A->>D: Memeriksa negara, jenis identitas dan kepemilikan identitas yang diubah
+ A->>A: Memeriksa nomor identitas baru dan jumlah dokumen
+ alt Data tidak valid atau dokumen pengganti belum tersedia
+  A-->>U: Meminta perbaikan data atau dokumen
+ else Data valid
+  A->>D: Menyimpan pengajuan perubahan identitas dan dokumen yang disertakan
+  A-->>U: Menampilkan hasil pengajuan
+ end

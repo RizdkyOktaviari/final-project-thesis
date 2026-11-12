@@ -1,0 +1,22 @@
+sequenceDiagram
+ title REQ-PD-003 - Menyetujui perubahan dan menerapkannya pada tanggal efektif
+ actor U as HR Compensation & Benefit
+ actor E as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Meninjau perubahan dan dokumen pendukung
+ U->>A: Menyetujui pengajuan dengan komentar opsional
+ A->>D: Memeriksa kewenangan dan menyimpan keputusan
+ alt Masih ada tahap persetujuan berikutnya
+  A->>D: Melanjutkan ke tahap persetujuan berikutnya
+ else Persetujuan akhir selesai
+  A->>D: Menyimpan revisi yang disetujui dan status Approved
+  A-->>E: Mengirim pemberitahuan hasil persetujuan
+  A->>D: Menunggu sampai tanggal efektif berlaku
+  A->>D: Mencoba menerapkan revisi yang disetujui ke data pribadi
+  alt Penerapan berhasil
+   A->>D: Mencatat keberhasilan dan melepas penguncian bagian
+  else Penerapan gagal
+   A->>D: Mencatat kegagalan dan mempertahankan penguncian bagian
+  end
+ end

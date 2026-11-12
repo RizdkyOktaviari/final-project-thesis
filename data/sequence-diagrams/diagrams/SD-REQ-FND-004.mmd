@@ -1,0 +1,17 @@
+sequenceDiagram
+ title REQ-FND-004 - Mengaktifkan proxy dan berganti konteks pengguna
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Meminta daftar akses proxy yang tersedia
+ A->>D: Memeriksa persetujuan, status aktif, perusahaan dan masa berlaku
+ A-->>U: Menampilkan akses proxy yang dapat digunakan
+ U->>A: Memilih Switch User untuk pengguna yang diwakili
+ A->>D: Memeriksa kembali akses aktif dan pengguna tujuan
+ alt Proxy tidak berlaku atau pengguna sudah menggunakan proxy
+  A-->>U: Menolak pergantian pengguna
+ else Proxy berlaku
+  A->>D: Mengambil hak akses pengguna yang diwakili
+  A->>A: Mengganti konteks pengguna dan mencatat awal sesi proxy
+  A-->>U: Menampilkan aplikasi dalam konteks pengguna yang diwakili
+ end

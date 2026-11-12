@@ -1,0 +1,17 @@
+sequenceDiagram
+ title REQ-FND-001 - Mengelola perusahaan
+ actor U as Administrator
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Memilih membuat atau memperbarui perusahaan
+ U->>A: Mengisi nama, negara, mata uang, status dan keterangan
+ A->>A: Memeriksa nama, negara dan kode mata uang tiga karakter
+ opt Membuat perusahaan baru
+  A->>D: Memeriksa nama perusahaan yang sudah digunakan
+ end
+ alt Data tidak memenuhi ketentuan
+  A-->>U: Menampilkan kesalahan untuk diperbaiki
+ else Data memenuhi ketentuan
+  A->>D: Menyimpan data dan status perusahaan yang dibuat atau diperbarui
+  A-->>U: Menampilkan hasil penyimpanan
+ end

@@ -1,0 +1,16 @@
+sequenceDiagram
+ title REQ-POS-001 - Membuat posisi secara umum
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Position
+ U->>A: Membuka formulir pembuatan posisi
+ U->>A: Mengisi kode, nama, unit organisasi, posisi induk dan tanggal berlaku
+ U->>A: Melampirkan Position Description dan mengisi atribut yang diperlukan
+ A->>D: Memeriksa keunikan kode serta referensi organisasi dan posisi induk
+ A->>A: Memeriksa isian wajib, lampiran Position Description dan rentang tanggal
+ alt Data tidak memenuhi ketentuan
+  A-->>U: Menampilkan kesalahan untuk diperbaiki
+ else Data memenuhi ketentuan
+  A->>D: Menyimpan posisi baru
+  A-->>U: Menampilkan hasil penyimpanan
+ end

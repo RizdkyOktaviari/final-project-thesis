@@ -1,0 +1,13 @@
+sequenceDiagram
+ title KON-HIR-005 - Jejak audit dan keterkaitan data
+actor U as User
+actor O as Pengguna Operasional
+participant A as HRIS
+participant D as Basis Data Rekrutmen
+U->>A: Melakukan tindakan atas pengajuan atau data karyawan
+A->>D: Mencatat pengguna, peran, aktivitas, waktu dan referensi terkait
+A->>D: Menyimpan perubahan dan mempertahankan riwayat
+A->>D: Menjaga hubungan keputusan, posisi dan hasil tinjauan dengan data terkait
+O->>A: Meminta jejak audit
+A->>D: Memeriksa kewenangan membaca audit
+A-->>O: Menampilkan catatan audit tanpa fasilitas perubahan

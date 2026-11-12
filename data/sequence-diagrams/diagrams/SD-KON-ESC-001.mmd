@@ -1,0 +1,14 @@
+sequenceDiagram
+ title KON-ESC-001 - Data pengajuan dan perbandingan status
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ U->>A: Membuka formulir perubahan status pegawai
+ A->>D: Mengambil identitas dan data pekerjaan pegawai saat ini
+ A-->>U: Menampilkan identitas pegawai dan data pekerjaan saat ini
+ A-->>U: Menampilkan posisi, departemen, atasan, klasifikasi upah, roster dan shift lama
+ U->>A: Mengisi jenis, alasan, justifikasi dan tanggal efektif perubahan
+ U->>A: Memilih usulan posisi, departemen, atasan, roster atau shift yang tersedia
+ U->>A: Melampirkan Position Description dan CAM bila berlaku
+ A->>D: Menyimpan usulan dan data pembanding pada pengajuan
+ A-->>U: Menampilkan perbandingan data lama dan usulan sesuai kewenangan

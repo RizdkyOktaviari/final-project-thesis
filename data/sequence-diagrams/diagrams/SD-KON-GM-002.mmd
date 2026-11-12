@@ -1,0 +1,14 @@
+sequenceDiagram
+ title KON-GM-002 - Mengonfigurasi formulir dan aturan bisnis
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Membuat atau memperbarui templat goal plan
+ U->>A: Mengatur kategori, kolom, kewajiban isian dan aturan bobot
+ A->>A: Memeriksa kelengkapan dan konsistensi konfigurasi
+ alt Konfigurasi tidak valid
+  A-->>U: Menampilkan kesalahan untuk diperbaiki
+ else Konfigurasi valid
+  A->>D: Menyimpan templat dan aturan kategori pegawai
+  A-->>U: Menampilkan hasil penyimpanan
+ end

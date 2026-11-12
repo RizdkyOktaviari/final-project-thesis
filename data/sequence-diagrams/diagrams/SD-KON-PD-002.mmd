@@ -1,0 +1,22 @@
+sequenceDiagram
+ title KON-PD-002 - Informasi pribadi dan biografi
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Membuka informasi pribadi atau biografi
+ A->>D: Mengambil data yang tersimpan
+ A-->>U: Menampilkan data dan kolom yang tersedia untuk perubahan
+ U->>A: Mengisi perubahan informasi pribadi atau tanggal dan tempat lahir
+ opt Status pernikahan berubah
+  U->>A: Melampirkan kartu keluarga yang baru
+ end
+ A->>A: Memeriksa data pribadi atau biografi dan dokumen yang diperlukan
+ opt Status pernikahan Married dipilih
+  A->>A: Memeriksa tanggal mulai status pernikahan
+ end
+ alt Data atau dokumen tidak memenuhi ketentuan
+  A-->>U: Menampilkan kesalahan untuk diperbaiki
+ else Data dan dokumen memenuhi ketentuan
+  A->>D: Menyimpan pengajuan perubahan
+  A-->>U: Menampilkan hasil pengajuan
+ end

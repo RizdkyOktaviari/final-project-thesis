@@ -1,0 +1,18 @@
+sequenceDiagram
+ title REQ-GM-008 - Merevisi KPI pada periode tengah tahun
+ actor U as Organization Development
+ actor E as User
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Membuka periode yang digunakan untuk revisi KPI
+ A->>D: Menyimpan status periode sesuai ketentuan
+ U->>A: Meminta perubahan goal plan yang telah selesai dengan alasan
+ A->>D: Memeriksa kewenangan, status goal plan dan periode
+ alt Perubahan tidak diizinkan
+  A-->>U: Menolak permintaan dan menampilkan alasan
+ else Perubahan diizinkan
+  A->>D: Mengembalikan goal plan ke draf dan mencatat tindakan
+  E->>A: Mengubah KPI selama periode terbuka
+  A->>D: Menyimpan perubahan KPI
+  A-->>E: Menampilkan hasil perubahan
+ end

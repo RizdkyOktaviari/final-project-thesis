@@ -1,0 +1,19 @@
+sequenceDiagram
+ title REQ-POS-004 - Mengaktifkan dan menonaktifkan posisi
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Position
+ U->>A: Memilih posisi dan mengubah status
+ alt Mengaktifkan posisi
+  A->>D: Memeriksa dan menyimpan perubahan status menjadi aktif
+  A-->>U: Menampilkan hasil aktivasi
+ else Menonaktifkan posisi
+ A->>D: Memeriksa apakah posisi ada dan masih memiliki penugasan pekerjaan aktif
+ alt Posisi tidak ditemukan atau memiliki penugasan aktif
+  A-->>U: Menolak penonaktifan dan menampilkan alasan
+ else Penonaktifan memenuhi pemeriksaan yang diterapkan
+  A->>D: Menyimpan status tidak aktif dan tanggal akhir berlaku
+  A-->>U: Menampilkan hasil penonaktifan
+ end
+ end
+ Note over A,D: Pemeriksaan kandidat dan posisi bawahan aktif belum ditemukan pada validasi penonaktifan yang ditelusuri.

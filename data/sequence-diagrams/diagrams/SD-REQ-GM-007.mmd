@@ -1,0 +1,15 @@
+sequenceDiagram
+ title REQ-GM-007 - Mengelola aktivitas yang terhubung ke KPI
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Memilih KPI dan mengisi aktivitas atau perubahan aktivitas
+ A->>D: Memeriksa kepemilikan, periode dan status KPI
+ A->>A: Memeriksa nama, status, prioritas dan lampiran aktivitas
+ alt Periode tidak terbuka, KPI mandatory atau data tidak valid
+  A-->>U: Menolak perubahan dan menampilkan alasan
+ else Aktivitas memenuhi ketentuan
+  A->>D: Menyimpan aktivitas dan lampiran yang diberikan
+  A-->>U: Menampilkan hasil penyimpanan
+ end
+ Note over A,D: Perintah yang ditelusuri mensyaratkan periode terbuka, termasuk untuk aktivitas.

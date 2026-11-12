@@ -1,0 +1,16 @@
+sequenceDiagram
+ title REQ-GMA-003 - Menyimpan draf sebelum menerima cascade
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Membuka goal plan dan memilih membuat KPI manual
+ A->>D: Memeriksa periode, status goal plan, jabatan dan bobot cascade
+ alt Pembuatan KPI manual belum memenuhi persyaratan
+  A-->>U: Menampilkan persyaratan bobot cascade
+ else Bobot memenuhi syarat atau pengguna termasuk pengecualian
+  U->>A: Mengisi dan menyimpan KPI
+  A->>D: Memeriksa kapasitas dan data KPI
+  A->>D: Menyimpan KPI dan riwayat tindakan
+  A-->>U: Menampilkan KPI yang tersimpan
+ end
+ Note over A,D: Pengecualian mencakup batas minimum template nol, status siap cascade, atau jabatan GMO ke atas.

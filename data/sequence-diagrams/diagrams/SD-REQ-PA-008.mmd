@@ -1,0 +1,21 @@
+sequenceDiagram
+ title REQ-PA-008 - Mengimpor dan memperbarui hasil normalisasi
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ U->>A: Memilih periode dan departemen yang memiliki data ekspor
+ opt Impor pertama pada periode
+  U->>A: Mengisi nama kelompok normalisasi
+ end
+ U->>A: Mengunggah hasil normalisasi dan mengisi keterangan
+ opt Memiliki dokumen pendukung
+  U->>A: Melampirkan dokumen pendukung
+ end
+ A->>D: Memeriksa kewenangan dan data ekspor terkait
+ A->>A: Memvalidasi hasil normalisasi yang diunggah
+ alt Data impor tidak valid
+  A-->>U: Menampilkan kesalahan untuk diperbaiki
+ else Data impor valid
+  A->>D: Menyimpan hasil normalisasi terbaru dan riwayat impor
+  A-->>U: Menampilkan hasil proses impor
+ end

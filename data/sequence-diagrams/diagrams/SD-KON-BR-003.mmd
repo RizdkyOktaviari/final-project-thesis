@@ -1,0 +1,16 @@
+sequenceDiagram
+ title KON-BR-003 - Akses dan kerahasiaan
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ U->>A: Meminta rincian klaim, riwayat atau dokumen pendukung
+ A->>D: Memeriksa identitas, kepemilikan, peran dan ruang lingkup perusahaan
+ alt Pengguna tidak berwenang
+  A-->>U: Menolak akses
+ else Pengguna berwenang
+  opt Permintaan berupa dokumen pendukung
+   A->>D: Memeriksa bahwa dokumen yang diminta terkait dengan klaim
+  end
+  A->>D: Mengambil klaim atau dokumen yang terkait
+  A-->>U: Menampilkan data atau menyediakan dokumen yang diizinkan
+ end

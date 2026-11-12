@@ -1,0 +1,18 @@
+sequenceDiagram
+ title KON-HIR-003 - Ketergantungan data antarmodul
+actor HR as HR Recruitment
+actor CB as HR Compensation & Benefit
+actor IT as IT & System
+actor F as Finance
+participant A as HRIS
+participant P as Position Management
+participant O as Organization Structure
+participant EC as Employee Central
+HR->>A: Membuka pencatatan penerimaan karyawan atau SBU
+A->>P: Meminta informasi posisi
+A->>O: Meminta struktur organisasi untuk demografi
+A->>EC: Meminta data karyawan sebagai pembanding
+A-->>HR: Menampilkan data rujukan sesuai kebutuhan
+CB->>A: Memproses kompensasi dan manfaat sesuai kewenangan
+IT->>A: Melakukan aktivasi data karyawan
+F->>A: Mencatat data payroll sesuai kewenangan

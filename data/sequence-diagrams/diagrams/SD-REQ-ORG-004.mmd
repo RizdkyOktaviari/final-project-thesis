@@ -1,0 +1,15 @@
+sequenceDiagram
+ title REQ-ORG-004 - Mengekspor struktur organisasi
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Struktur Organisasi
+ U->>A: Membuka bagan organisasi yang dapat diakses
+ A->>D: Mengambil data bagan sesuai pilihan pengguna
+ A-->>U: Menampilkan bagan organisasi
+ U->>A: Memilih ekspor PDF atau PNG
+ alt Tidak ada data bagan
+  A-->>U: Menampilkan bahwa ekspor tidak dapat dilakukan
+ else Data bagan tersedia
+  A->>A: Menyiapkan bagan untuk format yang dipilih
+  A-->>U: Mengunduh bagan dalam format PDF atau PNG
+ end

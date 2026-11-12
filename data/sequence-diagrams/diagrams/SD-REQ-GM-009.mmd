@@ -1,0 +1,9 @@
+sequenceDiagram
+ title REQ-GM-009 - Menangani perubahan jabatan dan struktur organisasi
+ actor U as Employee
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Membuka goal plan setelah perubahan data pekerjaan
+ A->>D: Mengambil goal plan dan status yang tersedia
+ A-->>U: Menampilkan informasi goal plan sesuai kewenangan
+ Note over A,D: Pengembalian otomatis goal plan ke draf akibat perubahan jabatan belum ditemukan dalam penelusuran saat ini.

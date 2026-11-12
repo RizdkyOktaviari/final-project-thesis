@@ -1,0 +1,17 @@
+sequenceDiagram
+ title KON-FND-002 - Identitas dan jejak aktivitas proxy
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Mengajukan akses untuk mewakili pengguna lain
+ A->>D: Mencatat identitas kedua pengguna dan riwayat pengajuan
+ U->>A: Memilih akses proxy yang disetujui
+ A->>D: Memeriksa status, identitas kedua pengguna dan masa berlaku
+ alt Akses proxy berlaku
+  U->>A: Beralih ke konteks pengguna yang diwakili
+  A->>D: Mencatat awal sesi dan identitas pengguna sebenarnya
+  U->>A: Mengubah data sesuai kewenangan pengguna yang diwakili
+  A->>D: Mencatat perubahan beserta identitas pelaku proxy
+ else Akses proxy tidak berlaku
+  A-->>U: Menolak penggunaan proxy
+ end

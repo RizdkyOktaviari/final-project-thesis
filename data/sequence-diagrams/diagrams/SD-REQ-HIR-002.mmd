@@ -1,0 +1,25 @@
+sequenceDiagram
+ title REQ-HIR-002 - Meninjau dan menyetujui RTE secara berjenjang
+actor OD as Organization Development
+actor HR as HR Recruitment
+actor HCM as Senior Manager HCM
+actor BU as Senior Manager Business Unit
+actor OPS as Kepala Operasional atau Divisi atau Teknis
+actor DIC as Director in Charge
+actor DHC as Director of HC
+participant A as HRIS
+OD->>A: Meninjau RTE dan memvalidasi manning budget
+OD->>A: Menyetujui pengajuan
+A-->>HR: Meneruskan RTE dan mengirim notifikasi
+HR->>A: Meninjau persyaratan rekrutmen dan menyetujui
+A-->>HCM: Meminta persetujuan
+HCM->>A: Menyetujui
+A-->>BU: Meminta persetujuan
+BU->>A: Menyetujui
+A-->>OPS: Meminta persetujuan
+OPS->>A: Menyetujui
+A-->>DIC: Meminta persetujuan
+DIC->>A: Menyetujui
+A-->>DHC: Meminta persetujuan akhir
+DHC->>A: Menyetujui RTE
+A-->>HR: Menampilkan proses RTE selesai

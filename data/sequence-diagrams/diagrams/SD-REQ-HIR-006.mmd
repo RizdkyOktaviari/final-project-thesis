@@ -1,0 +1,16 @@
+sequenceDiagram
+ title REQ-HIR-006 - Memperbaiki atau menarik SBU yang dikembalikan
+actor AP as Approver
+actor HR as HR Recruitment
+participant A as HRIS
+AP->>A: Mengembalikan usulan SBU
+A-->>HR: Mengirim notifikasi Send Back
+HR->>A: Membuka dan memperbaiki usulan
+alt Submit kembali
+ HR->>A: Mengirim usulan dan menyiapkan kembali alur persetujuan
+ A-->>HR: Menampilkan usulan untuk diproses ulang
+else Withdraw
+ HR->>A: Menarik usulan
+ A->>A: Mengubah status menjadi Withdrawn dan mencatat aktivitas
+ A-->>HR: Mengirim notifikasi dan mengakhiri proses
+end

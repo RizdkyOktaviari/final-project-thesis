@@ -1,0 +1,18 @@
+sequenceDiagram
+ title REQ-BR-007 - Mengembalikan dan mengajukan ulang klaim
+ actor U as HR Compensation & Benefit
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ actor E as User
+ U->>A: Memilih klaim dan memberikan keputusan Send Back
+ A->>D: Memeriksa kewenangan peninjau dan status klaim
+ alt Komentar tidak diisi atau tindakan tidak diizinkan
+  A-->>U: Menolak pengembalian dan meminta perbaikan
+ else Pengembalian memenuhi ketentuan
+  A->>D: Menyimpan status Send Back dan komentar peninjau
+  A-->>E: Memberitahukan klaim dikembalikan beserta komentar peninjau
+  E->>A: Memperbaiki klaim dan mengajukan ulang
+  A->>D: Memeriksa data, dokumen dan syarat pengajuan ulang
+  A->>D: Menyimpan pengajuan ulang dan melanjutkan alur persetujuan
+  A-->>U: Menyediakan klaim untuk pemeriksaan berikutnya
+ end

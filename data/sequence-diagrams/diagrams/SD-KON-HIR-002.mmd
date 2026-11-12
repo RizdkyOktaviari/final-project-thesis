@@ -1,0 +1,25 @@
+sequenceDiagram
+ title KON-HIR-002 - Kewenangan persetujuan dan dokumen pendukung
+actor U as User
+actor AP as Approver
+actor OD as Organization Development
+participant A as HRIS
+U->>A: Mengunggah dokumen pengajuan
+A->>A: Memeriksa kelengkapan dan format dokumen
+alt Dokumen RTE atau Position Description
+ A->>A: Memastikan dokumen berformat PDF
+else Dokumen pendukung umum
+ A->>A: Memeriksa format PDF atau JPG sesuai ketentuan
+end
+AP->>A: Membuka pengajuan untuk ditinjau
+A->>A: Memeriksa penugasan dan membatasi perubahan formulir
+alt Pemeriksa tidak berwenang
+ A-->>AP: Menolak akses pengajuan
+else Pemeriksa berwenang
+ AP->>A: Memberikan keputusan atau mengembalikan untuk perbaikan
+ opt Formulir berubah selama persetujuan
+  U->>A: Memberikan komentar perubahan
+ end
+end
+OD->>A: Meminta status persetujuan
+A-->>OD: Menampilkan status sesuai tingkat kewenangan

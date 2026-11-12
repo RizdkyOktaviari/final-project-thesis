@@ -1,0 +1,14 @@
+sequenceDiagram
+ title REQ-GM-012 - Mengekspor KPI sesuai kewenangan
+ actor U as Employee
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Memilih goal plan untuk diunduh
+ A->>D: Memeriksa izin unduh, perusahaan dan ruang lingkup pengguna
+ A->>D: Memeriksa status goal plan dan data KPI
+ alt Tidak berwenang atau goal plan masih draf
+  A-->>U: Menolak unduhan
+ else Goal plan dapat diunduh
+  A->>A: Menyiapkan dokumen PDF dari KPI yang diizinkan
+  A-->>U: Menyediakan PDF untuk diunduh
+ end

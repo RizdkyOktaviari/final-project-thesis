@@ -1,0 +1,25 @@
+sequenceDiagram
+ title REQ-PD-001 - Mengajukan perubahan data pribadi
+ actor U as User
+ actor HR as HR Compensation & Benefit
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Memilih bagian data pribadi yang akan diubah
+ A->>D: Mengambil data dan formulir untuk bagian yang dipilih
+ A-->>U: Menampilkan informasi yang dapat diajukan
+ U->>A: Mengisi perubahan, tanggal efektif dan dokumen yang diperlukan
+ opt Menyimpan draf informasi pribadi
+  U->>A: Memilih simpan draf
+  A->>D: Menyimpan draf untuk dilanjutkan kemudian
+ end
+ U->>A: Mengirim pengajuan
+ A->>A: Memeriksa data wajib, dokumen dan tanggal efektif
+ A->>D: Memeriksa pengajuan aktif pada bagian yang sama
+ alt Data tidak valid atau bagian masih terkunci
+  A-->>U: Menolak pengajuan dan menampilkan alasan
+ else Pengajuan memenuhi ketentuan
+  A->>D: Menyimpan permohonan, rincian dan penguncian bagian
+  A->>D: Memulai alur persetujuan sesuai konfigurasi
+  A-->>HR: Mengirim notifikasi kepada peninjau aktif
+  A-->>U: Menampilkan hasil pengajuan
+ end

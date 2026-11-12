@@ -1,0 +1,23 @@
+sequenceDiagram
+ title REQ-HIR-007 - Menentukan posisi untuk karyawan baru
+actor HR as HR Recruitment
+actor OD as Organization Development
+participant A as HRIS
+participant D as Basis Data Position
+HR->>A: Mencari posisi untuk karyawan baru
+A->>D: Mengambil posisi yang tersedia
+A-->>HR: Menampilkan hasil pencarian
+alt Posisi tersedia
+ HR->>A: Memilih posisi
+ A-->>HR: Membuka pencatatan data karyawan
+else Posisi belum tersedia
+ HR->>OD: Meminta pembuatan posisi
+ OD->>OD: Meninjau manning budget secara manual
+ alt Anggaran memenuhi ketentuan
+  OD->>A: Membuat posisi baru
+  A->>D: Menyimpan posisi
+  A-->>HR: Menyediakan posisi untuk pencatatan karyawan
+ else Anggaran tidak tersedia
+  OD-->>HR: Memberitahukan anggaran tidak tersedia
+ end
+end

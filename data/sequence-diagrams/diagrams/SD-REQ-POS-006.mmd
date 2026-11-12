@@ -1,0 +1,16 @@
+sequenceDiagram
+ title REQ-POS-006 - Mengelola data unit organisasi dan kode biaya
+ actor U as Organization Development
+ actor HR as HR Compensation & Benefit
+ participant A as HRIS
+ participant D as Basis Data Position
+ alt Mengelola unit organisasi
+  U->>A: Membuka dan mengubah unit organisasi
+  A->>D: Memeriksa data unit dan menyimpan perubahan
+  A-->>U: Menampilkan hasil pengelolaan unit
+ else Mengelola cost center
+  HR->>A: Membuka dan mengubah data cost center
+  A->>D: Memeriksa dan menyimpan data cost center
+  A-->>HR: Menampilkan hasil pengelolaan cost center
+ end
+ Note over A,D: Pembagian izin spesifik per peran masih perlu diperiksa pada konfigurasi akses.

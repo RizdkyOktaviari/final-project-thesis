@@ -1,0 +1,17 @@
+{
+  "id": "SD-FND-02",
+  "requirement_ids": [
+    "REQ-FND-003"
+  ],
+  "requirement_files": [
+    "data/requirements text/03-ec-foundation.md"
+  ],
+  "diagram_file": "data/sequence-diagrams/diagrams/SD-FND-02.mmd",
+  "contract": {
+    "scope_complete": false,
+    "allow_technical_refinement": true,
+    "closed_world": false,
+    "ordering": "shared_lifeline",
+    "assumptions": []
+  }
+}

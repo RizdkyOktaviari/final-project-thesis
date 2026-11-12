@@ -1,0 +1,16 @@
+sequenceDiagram
+ title KON-ORG-001 - Identitas unit, hierarki, dan standar kode
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Struktur Organisasi
+ U->>A: Membuat atau mengubah identitas dan induk unit organisasi
+ A->>D: Memeriksa kode, induk dan tingkat organisasi
+ opt Membuat unit baru
+  A->>A: Membuat kode berdasarkan tingkat unit
+ end
+ alt Induk tidak ditemukan atau perubahan membentuk siklus
+  A-->>U: Menolak perubahan dan menampilkan alasan
+ else Identitas dan hubungan memenuhi ketentuan
+  A->>D: Menyimpan kode, hubungan induk dan tanggal berlaku
+  A-->>U: Menampilkan unit yang tersimpan
+ end

@@ -1,0 +1,17 @@
+{
+  "id": "SD-ORG-02",
+  "requirement_ids": [
+    "REQ-ORG-002"
+  ],
+  "requirement_files": [
+    "data/requirements text/05-ec-organization-structure.md"
+  ],
+  "diagram_file": "data/sequence-diagrams/diagrams/SD-ORG-02.mmd",
+  "contract": {
+    "scope_complete": false,
+    "allow_technical_refinement": true,
+    "closed_world": false,
+    "ordering": "shared_lifeline",
+    "assumptions": []
+  }
+}

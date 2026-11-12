@@ -1,0 +1,16 @@
+sequenceDiagram
+ title KON-BR-004 - Jejak audit dan riwayat status
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ U->>A: Membuka riwayat klaim
+ A->>D: Memeriksa kewenangan dan mengambil klaim serta keputusan tercatat
+ A-->>U: Menampilkan status terkini, waktu pembuatan dan riwayat keputusan
+ opt Peninjau mengambil keputusan atas klaim
+  U->>A: Menyetujui, mengembalikan atau membatalkan klaim
+  A->>D: Mencatat keputusan, pelaku, waktu dan keterangan
+ end
+ opt Klaim dibuat dengan tanggal mundur oleh pengguna berwenang
+  A->>D: Menyimpan tanggal klaim, pemilik dan identitas serta waktu pembuatan
+ end
+ Note over A,D: Tampilan riwayat menggunakan data yang tersimpan; pengajuan dan penarikan tidak selalu memiliki entri keputusan tersendiri.

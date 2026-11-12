@@ -1,0 +1,15 @@
+sequenceDiagram
+ title REQ-PA-007 - Mengekspor data untuk normalisasi departemen
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ U->>A: Memilih periode penilaian dan departemen
+ A->>D: Memeriksa kewenangan dan kesiapan tiap departemen
+ alt Periode atau departemen belum memenuhi ketentuan
+  A-->>U: Menampilkan alasan ekspor belum tersedia
+ else Departemen siap diekspor
+  A->>D: Mengambil data penilaian peserta yang memenuhi syarat
+  A->>A: Membuat berkas normalisasi untuk setiap departemen
+  A->>D: Mencatat paket dan versi ekspor
+  A-->>U: Menyediakan berkas XLSX untuk diunduh
+ end

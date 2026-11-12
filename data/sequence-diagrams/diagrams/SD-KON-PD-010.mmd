@@ -1,0 +1,15 @@
+sequenceDiagram
+ title KON-PD-010 - Catatan aktivitas dan jejak audit
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Mengajukan, menyetujui atau mengembalikan perubahan
+ A->>D: Mencatat tindakan, pelaku, waktu dan komentar yang diberikan
+ A->>D: Mengaitkan aktivitas dengan pengajuan dan revisi terkait
+ U->>A: Membuka riwayat aktivitas atau perubahan
+ A->>D: Memeriksa kewenangan dan mengambil catatan yang tersedia
+ A-->>U: Menampilkan aktivitas dan komentar sesuai hak akses
+ opt Membuka riwayat perubahan yang disetujui
+  A->>D: Mengambil bagian dan rincian nilai perubahan
+  A-->>U: Menampilkan rincian perubahan sesuai kewenangan
+ end

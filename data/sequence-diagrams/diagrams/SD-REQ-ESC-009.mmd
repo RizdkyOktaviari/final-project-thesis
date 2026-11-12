@@ -1,0 +1,20 @@
+sequenceDiagram
+ title REQ-ESC-009 - Menghasilkan dokumen ESC
+ actor U as HR Admin
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ U->>A: Memilih jenis dokumen ESC
+ A->>D: Memeriksa kewenangan dan data sesuai ruang lingkup pengguna
+ alt Laporan individual
+  U->>A: Memilih pengajuan yang disetujui, templat dan penandatangan
+  A->>D: Mengambil revisi yang disetujui dan konfigurasi penandatangan
+  A-->>U: Menyediakan laporan individual PDF
+ else Laporan pemantauan
+  U->>A: Memilih periode dan kriteria laporan
+  A->>D: Mengambil data pengajuan yang sesuai
+  A-->>U: Menyediakan laporan XLSX setelah selesai dibuat
+ else Memorandum
+  U->>A: Memilih periode, templat dan penandatangan serta mengisi rincian memorandum
+  A->>D: Mengambil pengajuan yang disetujui dalam periode tanggal efektif
+  A-->>U: Menyediakan memorandum DOCX setelah selesai dibuat
+ end

@@ -1,0 +1,26 @@
+sequenceDiagram
+ title KON-PD-003 - Alamat dan informasi kontak
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Membuka alamat atau informasi kontak
+ A->>D: Mengambil data pegawai dan pilihan yang tersedia
+ A-->>U: Menampilkan rincian bagian yang dipilih
+ alt Perubahan alamat
+  U->>A: Mengisi jenis, alamat, wilayah, kode pos, tanggal dan penanda utama
+  A->>D: Memeriksa kesesuaian negara dan jenjang wilayah
+  A->>A: Memeriksa alamat dan kode pos serta urutan tanggal
+ else Perubahan informasi kontak
+  U->>A: Mengisi jenis dan nomor telepon serta penanda utama
+  opt Pengajuan mencakup telepon dan email
+   U->>A: Mengisi jenis dan alamat email serta penanda utama
+   A->>A: Memeriksa keberadaan telepon dan email serta format email
+  end
+  A->>D: Memeriksa jenis kontak dan kepemilikan data yang diubah
+ end
+ alt Data atau referensi tidak valid
+  A-->>U: Menampilkan kesalahan untuk diperbaiki
+ else Data valid
+  A->>D: Menyimpan pengajuan perubahan bagian terkait
+  A-->>U: Menampilkan hasil pengajuan
+ end

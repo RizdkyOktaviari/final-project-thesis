@@ -1,0 +1,37 @@
+sequenceDiagram
+ title KON-PD-008 - Dokumen pribadi dan latar belakang pegawai
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Membuka dokumen pribadi atau bagian latar belakang
+ A->>D: Mengambil data bagian yang dipilih
+ A-->>U: Menampilkan rincian yang tersedia
+ alt Pendidikan
+  U->>A: Mengisi sekolah, jurusan dan gelar serta menyertakan bukti kelulusan
+  A->>A: Memeriksa data wajib dan bukti kelulusan
+ else Penghargaan
+  U->>A: Mengisi nama penghargaan
+  A->>A: Memeriksa nama penghargaan
+ else Pengalaman kerja internal atau pekerjaan sebelumnya
+  U->>A: Mengisi tanggal mulai dan jabatan
+  opt Pekerjaan sebelumnya
+   U->>A: Mengisi tanggal berakhir dan nama perusahaan
+  end
+  A->>A: Memeriksa isian dan urutan tanggal
+ else Kursus
+  U->>A: Mengisi nama, durasi dan tanggal selesai
+  A->>A: Memeriksa data wajib
+ else Sertifikasi, keanggotaan atau kegiatan sukarela
+  U->>A: Mengisi nama sertifikasi atau nama organisasi sesuai bagian
+  A->>A: Memeriksa nama yang wajib diisi
+ else Dokumen pribadi
+  A-->>U: Menampilkan informasi dokumen pribadi yang tersedia
+ end
+ opt User mengajukan perubahan bagian latar belakang
+  alt Data atau dokumen tidak valid
+   A-->>U: Meminta perbaikan
+  else Data valid
+   A->>D: Menyimpan pengajuan perubahan untuk persetujuan
+   A-->>U: Menampilkan hasil pengajuan
+  end
+ end

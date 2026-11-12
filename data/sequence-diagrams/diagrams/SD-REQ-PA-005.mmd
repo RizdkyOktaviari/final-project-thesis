@@ -1,0 +1,19 @@
+sequenceDiagram
+ title REQ-PA-005 - Memperbaiki penilaian yang dikembalikan
+ actor U as User
+ actor P as Approver
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ P->>A: Mengembalikan penilaian dengan alasan
+ A->>D: Memeriksa kewenangan dan mencatat pengembalian
+ U->>A: Membuka penilaian yang perlu direvisi
+ A->>D: Memeriksa periode dan hak pengeditan
+ A-->>U: Menampilkan penilaian untuk diperbaiki
+ U->>A: Memperbaiki dan mengajukan ulang penilaian
+ A->>A: Memeriksa kelengkapan data wajib
+ alt Data belum lengkap atau tahap berubah
+  A-->>U: Menampilkan kesalahan untuk ditindaklanjuti
+ else Pengajuan ulang memenuhi ketentuan
+  A->>D: Menyimpan perubahan dan melanjutkan peninjauan
+  A-->>U: Menampilkan hasil pengajuan ulang
+ end

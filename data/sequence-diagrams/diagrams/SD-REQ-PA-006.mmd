@@ -1,0 +1,13 @@
+sequenceDiagram
+ title REQ-PA-006 - Mengirim notifikasi dan memantau proses penilaian
+ actor U as Organization Development
+ actor E as Employee
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ U->>A: Membuka pemantauan penilaian
+ A->>D: Mengambil status penilaian dalam ruang lingkup pengguna
+ A-->>U: Menampilkan daftar dan perkembangan penilaian
+ opt Jadwal pengingat penilaian diri terpenuhi
+  A->>D: Memeriksa penilaian yang masih memerlukan tindakan
+  A-->>E: Mengirim pengingat sesuai aturan yang berlaku
+ end

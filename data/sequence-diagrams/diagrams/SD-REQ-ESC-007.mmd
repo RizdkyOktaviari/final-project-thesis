@@ -1,0 +1,16 @@
+sequenceDiagram
+ title REQ-ESC-007 - Mengganti pemberi persetujuan berikutnya
+ actor U as HR Admin
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ actor P as Approver Pengganti
+ U->>A: Memilih pemberi persetujuan berikutnya yang belum aktif dan calon pengganti
+ U->>A: Mengisi alasan perubahan daftar persetujuan
+ A->>D: Memeriksa kewenangan HR Admin, tahap dan kelayakan calon
+ alt Tahap atau calon tidak memenuhi ketentuan
+  A-->>U: Menolak penggantian dan menampilkan alasan
+ else Penggantian memenuhi ketentuan
+  A->>D: Menyimpan pengganti dan mencatat perubahan pada riwayat
+  Note over A,P: Pemberi persetujuan yang aktif atau sudah selesai tidak diubah melalui daftar ini
+  A-->>U: Menampilkan pemberi persetujuan yang diperbarui
+ end

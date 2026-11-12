@@ -1,0 +1,11 @@
+sequenceDiagram
+ title KON-PD-001 - Daftar bagian data dalam cakupan BRD
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Membuka bagian data pribadi
+ A->>D: Mengambil bagian dan informasi yang tersedia sesuai kewenangan
+ A-->>U: Menampilkan informasi pribadi, alamat, kontak, identitas dan bagian lainnya
+ U->>A: Memilih bagian yang diizinkan untuk perubahan
+ A->>D: Memeriksa dukungan dan penguncian bagian yang dipilih
+ A-->>U: Menampilkan formulir atau alasan perubahan tidak tersedia

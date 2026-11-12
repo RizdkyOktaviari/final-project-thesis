@@ -1,0 +1,32 @@
+sequenceDiagram
+ title KON-PD-005 - Kontak darurat dan tanggungan
+ actor U as User
+ actor HR as HR Compensation & Benefit
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Membuka kontak darurat atau tanggungan
+ A->>D: Mengambil data milik pegawai
+ A-->>U: Menampilkan rincian bagian yang dipilih
+ alt Kontak darurat
+  U->>A: Mengisi nama, hubungan dan nomor telepon
+  opt Melengkapi rincian pilihan
+   U->>A: Mengisi nomor alternatif, jenis kelamin, tanggal lahir, email atau penanda utama
+  end
+  A->>D: Memeriksa kepemilikan dan jumlah kontak darurat
+  A->>A: Memeriksa isian dan format email
+ else Tanggungan
+  U->>A: Mengisi nama, hubungan, tanggal lahir dan rincian tanggungan
+  U->>A: Menyertakan atau menggunakan kembali dokumen pendukung
+  A->>D: Memeriksa hubungan dan kepemilikan tanggungan
+  A->>A: Memeriksa data dan dokumen pendukung
+ end
+ alt Data atau dokumen tidak valid atau jumlah kontak melebihi batas
+  A-->>U: Meminta perbaikan
+ else Data valid
+  A->>D: Menyimpan pengajuan perubahan
+  A-->>U: Menampilkan hasil pengajuan
+  opt Pengajuan tanggungan diperiksa HR
+   HR->>A: Menentukan kelayakan tanggungan dan menyetujui
+   A->>D: Mencatat keputusan kelayakan
+  end
+ end

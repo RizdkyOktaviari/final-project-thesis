@@ -1,0 +1,19 @@
+sequenceDiagram
+ title REQ-ESC-006 - Mendelegasikan tugas persetujuan
+ actor U as Approver
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ actor P as Penerima Delegasi
+ U->>A: Memilih penerima delegasi untuk tugas miliknya yang sedang aktif
+ A->>D: Memeriksa pemilik tugas, penerima, dan delegasi aktif
+ alt Pengguna atau penerima tidak memenuhi ketentuan
+  A-->>U: Menolak delegasi dan menampilkan alasan
+ else Delegasi memenuhi ketentuan
+  A->>D: Menetapkan atau mengganti penerima delegasi aktif
+  A->>D: Mencatat pemberi, penerima, dan waktu delegasi
+  A-->>P: Mengirim notifikasi penugasan
+  Note over U,P: Penerima delegasi tidak dapat mendelegasikan kembali tugas yang sama
+  P->>A: Mengambil keputusan atas tugas yang didelegasikan
+  A->>D: Mencatat keputusan dan identitas pemberi serta penerima delegasi
+  A-->>P: Menampilkan hasil keputusan
+ end

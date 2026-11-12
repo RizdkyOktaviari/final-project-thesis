@@ -1,0 +1,17 @@
+sequenceDiagram
+ title REQ-BR-004 - Memeriksa periode pengajuan
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ U->>A: Membuka formulir dan memilih periode bantuan
+ A->>A: Menentukan tahun ajaran berjalan dan tahun ajaran sebelumnya
+ A-->>U: Menampilkan pilihan periode dan status penguncian
+ U->>A: Mengajukan klaim pada periode yang dipilih
+ A->>D: Mengambil tanggal klaim dan periode pengajuan
+ A->>A: Memeriksa apakah periode tersedia dan apakah periode sebelumnya terkunci setelah 15 Juni
+ alt Periode tidak tersedia atau periode sebelumnya terkunci
+  A-->>U: Menolak pengajuan dan menampilkan alasan
+ else Periode dapat digunakan
+  A->>A: Menandai pemrosesan bulan berikutnya jika pengajuan dilakukan setelah tanggal 15
+  A-->>U: Melanjutkan pemeriksaan pengajuan
+ end

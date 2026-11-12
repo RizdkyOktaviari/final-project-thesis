@@ -1,0 +1,14 @@
+sequenceDiagram
+ title REQ-HIR-010 - Mengingatkan evaluasi masa percobaan
+actor HR as HR Recruitment
+actor DH as Department Head
+participant A as HRIS
+participant D as Basis Data Karyawan
+A->>D: Memeriksa tanggal akhir masa percobaan
+alt 30 hari sebelum berakhir
+ A-->>HR: Mengirim pengingat evaluasi 30 hari
+ HR->>DH: Mengirim email agar evaluasi dilakukan
+else 14 hari sebelum berakhir
+ A-->>HR: Mengirim pengingat evaluasi 14 hari
+ HR->>DH: Mengirim email agar evaluasi dilakukan
+end

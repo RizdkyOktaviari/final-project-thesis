@@ -1,0 +1,18 @@
+sequenceDiagram
+ title REQ-GMA-001 - Melakukan cascade setelah pengajuan KPI atasan
+ actor U as Direct Supervisor
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ actor E as Employee
+ U->>A: Memilih KPI untuk diteruskan kepada bawahan
+ A->>D: Memeriksa status goal plan dan hak akses atasan
+ alt Status belum memenuhi syarat cascade
+  A-->>U: Menolak cascade dan menampilkan alasan
+ else Status diajukan, pengajuan revisi, atau siap cascade
+  A->>D: Memeriksa bawahan yang memenuhi ketentuan
+  A-->>U: Menampilkan calon penerima
+  U->>A: Memilih bawahan dan mengirim KPI
+  A->>D: Menyimpan KPI hasil cascade
+  A-->>U: Menampilkan hasil cascade
+  A-->>E: Menyediakan KPI hasil cascade pada goal plan
+ end

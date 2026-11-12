@@ -1,0 +1,15 @@
+sequenceDiagram
+ title KON-FND-001 - Identitas perusahaan dan ruang lingkup data
+ actor U as Administrator
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Membuat atau memperbarui data perusahaan
+ A->>A: Memeriksa identitas dan atribut yang wajib diisi
+ opt Perusahaan baru
+  A->>D: Memeriksa nama perusahaan agar tidak duplikat
+ end
+ A->>D: Menyimpan identitas dan status perusahaan
+ A-->>U: Menampilkan hasil penyimpanan
+ U->>A: Membuka data pada perusahaan yang dipilih
+ A->>D: Memeriksa ruang lingkup perusahaan pengguna
+ A-->>U: Menyediakan data sesuai kewenangan

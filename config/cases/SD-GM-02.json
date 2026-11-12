@@ -1,0 +1,17 @@
+{
+  "id": "SD-GM-02",
+  "requirement_ids": [
+    "REQ-GM-004"
+  ],
+  "requirement_files": [
+    "data/requirements text/08-pmgm-goal-management.md"
+  ],
+  "diagram_file": "data/sequence-diagrams/diagrams/SD-GM-02.mmd",
+  "contract": {
+    "scope_complete": false,
+    "allow_technical_refinement": true,
+    "closed_world": false,
+    "ordering": "shared_lifeline",
+    "assumptions": []
+  }
+}

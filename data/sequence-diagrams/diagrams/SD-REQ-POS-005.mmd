@@ -1,0 +1,20 @@
+sequenceDiagram
+ title REQ-POS-005 - Mencari dan melihat bagan posisi beserta riwayatnya
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Position
+ U->>A: Memilih tanggal dan kriteria pencarian posisi
+ A->>D: Mengambil posisi sesuai ruang lingkup dan tanggal berlaku
+ A->>A: Menyaring posisi sesuai kriteria yang dipilih
+ alt Tidak ada posisi yang sesuai
+  A-->>U: Menampilkan hasil kosong
+ else Posisi ditemukan
+  A-->>U: Menampilkan bagan posisi dan hubungan induknya
+  U->>A: Memilih posisi untuk melihat rincian
+  A-->>U: Menampilkan rincian posisi yang tersedia
+ end
+ opt Pengguna membuka riwayat posisi
+  U->>A: Memilih catatan riwayat
+  A->>D: Mengambil catatan audit perubahan posisi
+  A-->>U: Menampilkan rincian riwayat
+ end

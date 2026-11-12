@@ -1,0 +1,21 @@
+sequenceDiagram
+ title REQ-BR-005 - Melampirkan dokumen pendukung
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ U->>A: Memilih dokumen untuk klaim draf atau Send Back
+ A->>D: Memeriksa kepemilikan, kewenangan dan status klaim
+ A->>A: Memeriksa ukuran, format PDF dan isi berkas
+ alt Dokumen kosong, lebih dari 10 MB atau bukan PDF yang valid
+  A-->>U: Menolak dokumen dan menampilkan alasan
+ else Dokumen memenuhi ketentuan
+  A->>D: Menyimpan dokumen dan mengaitkannya dengan klaim
+  A-->>U: Menampilkan dokumen yang dilampirkan
+ end
+ U->>A: Mengajukan klaim
+ A->>D: Memeriksa ketersediaan dokumen pendukung
+ alt Belum ada dokumen
+  A-->>U: Menolak pengajuan dan meminta dokumen
+ else Dokumen tersedia
+  A-->>U: Melanjutkan pemeriksaan pengajuan
+ end

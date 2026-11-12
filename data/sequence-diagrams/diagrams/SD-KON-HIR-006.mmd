@@ -1,0 +1,9 @@
+sequenceDiagram
+ title KON-HIR-006 - Migrasi riwayat dan konteks proses berjalan
+actor M as Petugas Migrasi
+participant A as HRIS
+participant D as Basis Data Rekrutmen
+M->>A: Menyiapkan riwayat Manage Hiring sejak 2021 hingga data terbaru
+A->>D: Menyimpan riwayat yang dimigrasikan
+A-->>M: Menampilkan hasil migrasi
+Note over M,A: Pembuatan akun dan pencatatan biometrik merupakan konteks proses lama; fungsi baru mengikuti ruang lingkup yang disepakati.

@@ -1,0 +1,20 @@
+sequenceDiagram
+ title REQ-FND-012 - Mendukung integrasi data
+ actor U as Administrator
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ participant E as Microsoft Entra
+ U->>A: Meminta sinkronisasi status pengguna perusahaan
+ A->>D: Memeriksa kewenangan dan konfigurasi perusahaan aktif
+ alt Konfigurasi atau akses tidak tersedia
+  A-->>U: Menampilkan alasan sinkronisasi tidak dapat dilakukan
+ else Konfigurasi tersedia
+  A->>E: Meminta status pengguna yang terdaftar
+  alt Permintaan data gagal
+   A->>A: Mencatat kegagalan sinkronisasi
+   A-->>U: Menampilkan hasil kegagalan
+  else Data diterima
+   A->>D: Memadankan dan memperbarui status pengguna perusahaan
+   A-->>U: Menampilkan ringkasan hasil sinkronisasi
+  end
+ end

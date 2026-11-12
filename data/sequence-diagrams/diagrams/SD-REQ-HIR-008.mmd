@@ -1,0 +1,16 @@
+sequenceDiagram
+ title REQ-HIR-008 - Mencatat data awal karyawan baru
+actor HR as HR Recruitment
+participant A as HRIS
+participant D as Basis Data Karyawan
+HR->>A: Memilih posisi yang tersedia
+HR->>A: Mengisi data hubungan kerja, organisasi dan informasi pribadi
+HR->>A: Mengisi keluarga, alamat, pendidikan, telepon dan National ID
+HR->>A: Mengisi User ID HRIS dan email serta mengunggah dokumen
+A->>A: Memeriksa kelengkapan dokumen dan format PDF atau JPG
+alt Dokumen belum lengkap atau format tidak sesuai
+ A-->>HR: Meminta perbaikan dokumen
+else Data dan dokumen memenuhi ketentuan
+ A->>D: Menyimpan data karyawan dan posisi yang dipilih
+ A-->>HR: Menampilkan hasil pencatatan
+end

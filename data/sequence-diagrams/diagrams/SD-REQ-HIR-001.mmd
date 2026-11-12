@@ -1,0 +1,17 @@
+sequenceDiagram
+ title REQ-HIR-001 - Mengajukan kebutuhan penerimaan karyawan
+actor DH as Department Head
+actor OD as Organization Development
+participant A as HRIS
+DH->>DH: Memeriksa manning budget yang disetujui
+opt Anggaran belum tersedia
+ DH->>OD: Mengusulkan anggaran baru kepada departemen terkait
+end
+DH->>A: Mengunggah dokumen RTE dan Position Description
+A->>A: Memeriksa kelengkapan dan format PDF kedua dokumen
+alt Dokumen tidak lengkap atau bukan PDF
+ A-->>DH: Meminta perbaikan dokumen
+else Dokumen lengkap
+ DH->>A: Mengirim pengajuan RTE
+ A-->>OD: Meneruskan pengajuan dan mengirim notifikasi
+end

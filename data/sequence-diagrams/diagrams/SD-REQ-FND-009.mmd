@@ -1,0 +1,23 @@
+sequenceDiagram
+ title REQ-FND-009 - Menjalankan alur persetujuan bersama
+ actor U as User
+ actor AP as Approver
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Mengajukan transaksi yang memerlukan persetujuan
+ A->>D: Mengambil konfigurasi yang berlaku dan memulai proses
+ A-->>AP: Menyediakan tugas untuk ditinjau
+ AP->>A: Memilih tindakan pada tugas persetujuan
+ A->>D: Memeriksa kewenangan, status dan tindakan yang diizinkan
+ alt Tindakan tidak diizinkan
+  A-->>AP: Menolak tindakan dan menampilkan alasan
+ else Tindakan diizinkan
+  alt Pemberi persetujuan menyetujui
+   AP->>A: Menyetujui tugas
+   A->>D: Mencatat keputusan dan melanjutkan tahap sesuai konfigurasi
+  else Pemberi persetujuan mengembalikan atau menolak
+   AP->>A: Mengembalikan atau menolak sesuai tindakan yang diizinkan
+   A->>D: Mencatat keputusan dan memperbarui status
+  end
+  A-->>U: Menampilkan perkembangan transaksi
+ end

@@ -1,0 +1,17 @@
+sequenceDiagram
+ title REQ-FND-010 - Mendelegasikan tugas persetujuan
+ actor U as Approver
+ actor P as Penerima Delegasi
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Memilih penerima delegasi untuk tugas persetujuan aktif
+ A->>D: Memeriksa penugasan approver dan kelayakan penerima
+ alt Tugas atau penerima tidak memenuhi ketentuan
+  A-->>U: Menolak delegasi dan menampilkan alasan
+ else Delegasi diizinkan
+  A->>D: Menyimpan perubahan penugasan dan riwayat
+  A-->>P: Menyediakan tugas yang didelegasikan
+  P->>A: Mengambil tindakan atas tugas
+  A->>D: Mencatat tindakan, penerima delegasi dan pemberi persetujuan asal
+  A-->>P: Menampilkan hasil tindakan
+ end

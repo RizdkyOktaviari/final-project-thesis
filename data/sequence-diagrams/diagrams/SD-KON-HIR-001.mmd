@@ -1,0 +1,14 @@
+sequenceDiagram
+ title KON-HIR-001 - Isi dan perilaku data pada formulir SBU
+actor HR as HR Recruitment
+actor AP as Approver
+participant A as HRIS
+HR->>A: Membuka formulir SBU
+A-->>HR: Menampilkan demografi berdasarkan division, department dan section
+A-->>HR: Menampilkan grade dan informasi Staff serta Non-Staff
+A-->>HR: Menampilkan informasi agama dan jumlah tenaga kerja Staff
+HR->>A: Menambahkan beberapa pembanding internal dan riwayat pekerjaan
+HR->>A: Mengisi gaji sebelumnya dan komponen penawaran secara manual
+A-->>HR: Menampilkan pilihan employment status dan work roster cycle
+AP->>A: Meninjau usulan SBU
+A-->>AP: Menampilkan grade sebagai informasi yang tidak dapat diubah

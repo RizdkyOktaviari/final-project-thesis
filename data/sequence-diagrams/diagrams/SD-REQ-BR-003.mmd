@@ -1,0 +1,19 @@
+sequenceDiagram
+ title REQ-BR-003 - Memeriksa kelayakan dan riwayat klaim
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ U->>A: Memilih tanggungan dan mengajukan klaim pendidikan
+ A->>D: Memeriksa status pegawai, kepemilikan dan tanggal lahir tanggungan
+ A->>A: Memeriksa usia terhadap batas yang dikonfigurasi
+ A->>D: Memeriksa kesesuaian tingkat pendidikan dan sekolah dengan data tanggungan
+ A->>D: Memeriksa klaim pegawai dan pegawai lain pada periode yang sama
+ A->>D: Memeriksa jumlah klaim PAUD atau TK dan sisa hak manfaat
+ alt Tanggungan tidak layak, klaim duplikat atau batas telah tercapai
+  A-->>U: Menolak pengajuan dan menampilkan alasan
+ else Pemeriksaan terpenuhi
+  A->>D: Melanjutkan penyimpanan dan pengajuan klaim
+  A-->>U: Menampilkan hasil pengajuan
+ end
+ Note over A,D: Batas usia bawaan 23 tahun menolak usia 23 tahun atau lebih; nilainya dapat dikonfigurasi.
+ Note over A,D: Klaim PAUD dibatasi satu kali dan TK dua kali; klaim pegawai kontrak tetap diperiksa terhadap saldo dan klaim pegawai lain.

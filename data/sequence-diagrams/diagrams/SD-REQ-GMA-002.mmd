@@ -1,0 +1,16 @@
+sequenceDiagram
+ title REQ-GMA-002 - Membatasi cascade kepada karyawan Non-Staff
+ actor U as Direct Supervisor
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ actor E as Employee Non-Staff
+ U->>A: Memilih KPI dan calon penerima cascade
+ A->>D: Memeriksa perusahaan, periode aktif dan hubungan pelaporan
+ alt Calon bukan bawahan yang memenuhi ketentuan
+  A-->>U: Tidak menyediakan calon sebagai penerima cascade
+ else Calon memenuhi ketentuan penerimaan
+  A-->>U: Menampilkan calon penerima yang tersedia
+  U->>A: Memilih penerima dan mengirim KPI
+  A->>D: Menyimpan KPI hasil cascade pada goal plan penerima
+  A-->>E: Menyediakan KPI hasil cascade
+ end

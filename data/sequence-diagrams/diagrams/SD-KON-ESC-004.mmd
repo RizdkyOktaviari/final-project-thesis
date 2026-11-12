@@ -1,0 +1,17 @@
+sequenceDiagram
+ title KON-ESC-004 - Kebijakan demosi
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ U->>A: Memilih jenis perubahan demosi
+ A->>D: Memeriksa jenis perubahan yang tersedia
+ A-->>U: Menampilkan formulir pengajuan demosi
+ U->>A: Mengisi alasan, justifikasi dan rincian perubahan yang tersedia
+ U->>A: Melampirkan dokumen yang dipersyaratkan dan mengajukan demosi
+ A->>D: Memeriksa data dan dokumen sesuai ketentuan ESC
+ alt Pengajuan tidak memenuhi ketentuan
+  A-->>U: Meminta perbaikan
+ else Pengajuan memenuhi ketentuan
+  A->>D: Menyimpan pengajuan demosi
+  A-->>U: Menampilkan hasil pengajuan
+ end

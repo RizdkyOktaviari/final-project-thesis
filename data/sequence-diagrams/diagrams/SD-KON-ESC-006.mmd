@@ -1,0 +1,21 @@
+sequenceDiagram
+ title KON-ESC-006 - Jejak audit dan riwayat
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ U->>A: Membuat atau mengajukan perubahan ESC
+ A->>D: Menyimpan revisi dan mengaitkan aktivitas dengan pengajuan
+ opt Persetujuan, pengembalian, penarikan atau delegasi
+  U->>A: Melakukan tindakan sesuai kewenangan
+  A->>D: Mencatat tindakan, waktu, identitas pelaku dan komentar yang diberikan
+  opt Tugas dikerjakan melalui delegasi
+   A->>D: Mengaitkan penerima delegasi dengan pemberi persetujuan asal
+  end
+ end
+ opt Pengguna mengunduh dokumen ESC
+  U->>A: Meminta dokumen yang telah dibuat
+  A->>D: Mencatat hasil dan waktu akses dokumen beserta pengguna
+ end
+ U->>A: Membuka riwayat aktivitas pengajuan
+ A->>D: Memeriksa kewenangan dan mengambil riwayat terkait
+ A-->>U: Menampilkan aktivitas sesuai hak akses

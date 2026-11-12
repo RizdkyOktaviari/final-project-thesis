@@ -1,0 +1,19 @@
+sequenceDiagram
+ title REQ-ESC-013 - Menyimpan dan menggunakan tanda tangan digital
+ actor U as Administrator Penandatangan
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ U->>A: Mengatur penandatangan dan mengunggah gambar tanda tangan PNG atau JPEG
+ A->>D: Memeriksa kewenangan dan ruang lingkup perusahaan
+ A->>A: Memeriksa gambar dan kesesuaian format
+ alt Gambar atau pengguna tidak memenuhi ketentuan
+  A-->>U: Menolak penyimpanan dan menampilkan alasan
+ else Data memenuhi ketentuan
+  A->>D: Menyimpan konfigurasi penandatangan dan berkas tanda tangan
+  A->>D: Menyimpan versi konfigurasi penandatangan
+  A-->>U: Menampilkan konfigurasi penandatangan
+ end
+ opt Dokumen ESC memerlukan tanda tangan
+  A->>D: Mengambil penandatangan yang berlaku
+  A->>A: Menghasilkan dokumen dengan tanda tangan tersimpan
+ end

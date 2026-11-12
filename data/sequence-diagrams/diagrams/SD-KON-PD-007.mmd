@@ -1,0 +1,26 @@
+sequenceDiagram
+ title KON-PD-007 - Kolom yang dibatasi untuk perubahan oleh pegawai
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Membuka informasi pekerjaan atau data pribadi
+ A->>D: Mengambil data dan memeriksa peran serta izin pengguna
+ alt Informasi waktu kerja
+  A->>D: Mengambil roster dan jadwal kerja dari data pekerjaan aktif
+  A-->>U: Menampilkan informasi waktu kerja
+ else Hubungan pekerjaan
+  A-->>U: Menampilkan hubungan pekerjaan
+  opt User HR Compensation & Benefit memiliki izin perubahan
+   U->>A: Mengubah hubungan pekerjaan miliknya
+   A->>D: Memeriksa data dan menyimpan perubahan
+   A-->>U: Menampilkan hasil perubahan
+  end
+ else Bagian data pribadi lain
+  A-->>U: Menampilkan informasi sesuai hak akses
+  opt Pengguna memiliki hak perubahan pada bagian tersebut
+   U->>A: Mengajukan perubahan yang tersedia
+   A->>D: Memeriksa dan menyimpan pengajuan
+   A-->>U: Menampilkan hasil pengajuan
+  end
+ end
+ Note over A,D: Hak perubahan berbeda menurut bagian dan peran; pengelolaan hubungan pekerjaan pegawai lain memerlukan izin pengelolaan.

@@ -1,0 +1,18 @@
+sequenceDiagram
+ title REQ-BR-008 - Mengajukan klaim dengan tanggal mundur
+ actor U as HR Admin atau Super Admin
+ actor HR as HR Compensation & Benefit
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ U->>A: Memilih pegawai dan mengisi tanggal serta alasan klaim mundur
+ A->>D: Memeriksa kewenangan, perusahaan dan kelayakan pegawai
+ alt Pengguna tidak berwenang atau data tidak memenuhi syarat
+  A-->>U: Menolak pembuatan klaim dan menampilkan alasan
+ else Pengajuan memenuhi ketentuan
+  A->>D: Memeriksa manfaat, tanggungan dan riwayat klaim
+  A->>D: Menyimpan draf atas nama pegawai dengan tanggal yang dipilih dan alasan
+  A-->>HR: Mengirim notifikasi pembuatan klaim tanggal mundur
+  U->>A: Melengkapi dokumen dan mengajukan klaim
+  A->>D: Memeriksa syarat pengajuan dan memulai persetujuan
+  A-->>U: Menampilkan hasil pengajuan
+ end

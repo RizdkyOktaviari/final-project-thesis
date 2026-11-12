@@ -1,0 +1,26 @@
+sequenceDiagram
+ title REQ-PA-001 - Mengonfigurasi dan meluncurkan penilaian kinerja
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ U->>A: Membuat atau memperbarui templat penilaian
+ A->>D: Menyimpan pengaturan dan bagian templat
+ U->>A: Menentukan periode, peserta dan alur peninjauan
+ A->>D: Mengambil data peserta dan konfigurasi yang dipilih
+ A-->>U: Menampilkan pratinjau peserta dan alur
+ U->>A: Meluncurkan periode penilaian
+ A->>A: Memeriksa kelengkapan dan kelayakan peluncuran
+ alt Konfigurasi belum memenuhi ketentuan
+  A-->>U: Menampilkan alasan untuk diperbaiki
+ else Konfigurasi memenuhi ketentuan
+  A->>D: Menyimpan peluncuran dan menyiapkan penilaian peserta
+  A-->>U: Menampilkan hasil peluncuran
+ end
+ opt Pengguna mencoba mengubah templat yang sudah digunakan
+  U->>A: Meminta perubahan templat
+  A-->>U: Menolak perubahan templat yang telah digunakan
+ end
+ opt Periode akan ditutup
+  U->>A: Menutup periode penilaian
+  A->>D: Menyimpan status periode
+ end

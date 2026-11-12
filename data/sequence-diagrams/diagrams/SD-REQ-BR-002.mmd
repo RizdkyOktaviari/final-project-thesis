@@ -1,0 +1,15 @@
+sequenceDiagram
+ title REQ-BR-002 - Menghitung nilai bantuan pendidikan
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ U->>A: Memilih manfaat, periode, tanggungan dan tingkat pendidikan
+ A->>D: Mengambil periode akademik, tanggal kerja dan aturan manfaat berdasarkan tingkat pendidikan
+ alt Aturan manfaat tidak tersedia
+  A-->>U: Menampilkan bahwa perhitungan belum tersedia
+ else Aturan manfaat tersedia
+  A->>A: Menghitung hari masa kerja dalam periode dan faktor prorata
+  A->>D: Mengambil jumlah klaim yang sudah terpakai
+  A->>A: Menghitung tarif dikalikan faktor prorata dan mengurangi klaim yang terpakai
+  A-->>U: Menampilkan hasil perhitungan dan sisa hak yang tidak dapat diedit
+ end

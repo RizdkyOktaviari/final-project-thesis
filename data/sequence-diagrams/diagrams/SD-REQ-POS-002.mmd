@@ -1,0 +1,17 @@
+sequenceDiagram
+ title REQ-POS-002 - Membuat posisi bawahan dari bagan posisi
+ actor U as Organization Development
+ participant A as HRIS
+ participant D as Basis Data Position
+ U->>A: Memilih posisi induk dan Add Position Below
+ A->>D: Mengambil posisi induk dan unit organisasinya
+ A-->>U: Menampilkan formulir dengan posisi induk dan hierarki organisasi terisi
+ U->>A: Melengkapi kode, nama, tingkat dan tanggal berlaku posisi
+ A->>D: Memeriksa induk, unit organisasi dan keunikan kode
+ A->>A: Memeriksa kelengkapan serta tingkat posisi terhadap induk
+ alt Data tidak memenuhi ketentuan
+  A-->>U: Menampilkan kesalahan untuk diperbaiki
+ else Data memenuhi ketentuan
+  A->>D: Menyimpan posisi bawahan dengan induk yang dipilih
+  A-->>U: Menampilkan hasil penambahan posisi
+ end

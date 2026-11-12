@@ -1,0 +1,15 @@
+sequenceDiagram
+ title REQ-PD-010 - Meneruskan perubahan yang disetujui ke modul terkait
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ A->>D: Memeriksa perubahan yang disetujui dan telah mencapai tanggal efektif
+ alt Perubahan memenuhi syarat penerapan
+  A->>D: Menerapkan revisi yang disetujui pada bagian data terkait
+  U->>A: Membuka data pribadi setelah penerapan
+  A->>D: Mengambil data terbaru dari bagian terkait
+  A-->>U: Menampilkan data yang telah diperbarui
+ else Belum memenuhi syarat penerapan
+  A->>D: Membiarkan perubahan menunggu penerapan
+ end
+ Note over A,D: Pemicu terpisah untuk seluruh modul terkait belum dibuktikan pada penelusuran saat ini.

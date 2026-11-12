@@ -2,7 +2,7 @@
 
 Sumber requirements: https://github.com/RizdkyOktaviari/final-project-thesis/tree/main/data/requirements%20text
 
-Dataset terdiri dari **30 sequence diagram** dalam format Mermaid (.mmd), masing-masing dipetakan ke kebutuhan fungsional yang relevan di 10 modul. Sebanyak **26 diagram tanpa injeksi kesalahan disengaja** dan **4 diagram dengan injeksi inkonsistensi semantik terkontrol**.
+Dataset terdiri dari **150 sequence diagram** dalam format Mermaid (.mmd). Setiap file dipetakan ke **satu** header `REQ` atau `KON` di 10 modul. Pemeriksaan detail terhadap implementasi dan requirement masih berlangsung; pemetaan satu banding satu tidak berarti isi setiap diagram telah lengkap atau terverifikasi. Tidak ada injeksi inkonsistensi semantik yang disengaja.
 
 ## Struktur
 - `diagrams/*.mmd`: satu sequence diagram per berkas.
@@ -11,7 +11,7 @@ Dataset terdiri dari **30 sequence diagram** dalam format Mermaid (.mmd), masing
 
 ## Catatan penggunaan penelitian
 - Angka label 0 berarti tidak ada kesalahan *yang sengaja diinjeksi*, **bukan** jaminan diagram sempurna.
-- Label 1 menunjukkan diagram dengan kesalahan terkontrol, seperti omission, addition, dan temporal violation.
+- Tidak ada diagram yang saat ini berlabel 1; label injeksi sebelumnya telah dicabut ketika diagram diselaraskan dengan implementasi aktif.
 - Pemisahan evaluasi: berikan model hanya requirements dan berkas diagram, **jangan** berikan manifest atau ground truth saat inferensi.
 - Tetapkan terlebih dahulu unit penilaian (diagram atau pasangan requirement–diagram), kemudian lakukan review dan anotasi pakar untuk membangun gold standard.
 - Untuk hasil yang reprodusibel, kunci revisi commit dan validasi sintaks Mermaid sebelum eksperimen.

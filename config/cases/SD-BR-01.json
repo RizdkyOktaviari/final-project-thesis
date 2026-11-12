@@ -1,0 +1,17 @@
+{
+  "id": "SD-BR-01",
+  "requirement_ids": [
+    "REQ-BR-001"
+  ],
+  "requirement_files": [
+    "data/requirements text/01-ec-benefit-reimbursement.md"
+  ],
+  "diagram_file": "data/sequence-diagrams/diagrams/SD-BR-01.mmd",
+  "contract": {
+    "scope_complete": false,
+    "allow_technical_refinement": true,
+    "closed_world": false,
+    "ordering": "shared_lifeline",
+    "assumptions": []
+  }
+}

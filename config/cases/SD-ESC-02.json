@@ -1,0 +1,17 @@
+{
+  "id": "SD-ESC-02",
+  "requirement_ids": [
+    "REQ-ESC-002"
+  ],
+  "requirement_files": [
+    "data/requirements text/02-ec-employee-status-change.md"
+  ],
+  "diagram_file": "data/sequence-diagrams/diagrams/SD-ESC-02.mmd",
+  "contract": {
+    "scope_complete": false,
+    "allow_technical_refinement": true,
+    "closed_world": false,
+    "ordering": "shared_lifeline",
+    "assumptions": []
+  }
+}

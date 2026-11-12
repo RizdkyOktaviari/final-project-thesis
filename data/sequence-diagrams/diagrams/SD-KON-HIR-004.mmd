@@ -1,0 +1,14 @@
+sequenceDiagram
+ title KON-HIR-004 - Kerahasiaan dan pembatasan akses
+actor U as User
+participant A as HRIS
+participant D as Basis Data Rekrutmen
+U->>A: Masuk dan meminta data atau dokumen rekrutmen
+A->>A: Memeriksa autentikasi dan kewenangan pengguna
+alt Pengguna berwenang
+ A->>D: Mengambil data atau dokumen sesuai hak akses
+ A-->>U: Menampilkan data yang diizinkan
+ A->>D: Mengelola informasi dan catatan sesuai kebijakan privasi serta retensi
+else Pengguna tidak berwenang
+ A-->>U: Menolak melihat, mengunduh atau mengubah data
+end

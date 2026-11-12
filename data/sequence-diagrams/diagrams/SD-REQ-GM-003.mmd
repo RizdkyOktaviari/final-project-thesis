@@ -1,0 +1,18 @@
+sequenceDiagram
+ title REQ-GM-003 - Menurunkan KPI kepada bawahan
+ actor U as Direct Supervisor
+ actor E as User
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Memilih KPI dan bawahan untuk cascade
+ A->>D: Memeriksa status goal plan dan hubungan pelaporan
+ alt KPI atau penerima tidak memenuhi ketentuan
+  A-->>U: Menolak cascade dan menampilkan alasan
+ else Cascade diizinkan
+  U->>A: Mengisi rincian dan memilih apakah KPI bersifat mandatory
+  A->>D: Memeriksa bobot dan menyimpan KPI penerima
+  A-->>E: Menyediakan KPI hasil cascade pada goal plan
+  opt KPI ditandai mandatory
+   A-->>E: Membatasi perubahan dan penghapusan KPI tersebut
+  end
+ end

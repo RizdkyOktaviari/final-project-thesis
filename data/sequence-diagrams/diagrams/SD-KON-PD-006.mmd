@@ -1,0 +1,27 @@
+sequenceDiagram
+ title KON-PD-006 - Rincian informasi pembayaran
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Pribadi
+ U->>A: Membuka informasi pembayaran
+ A->>D: Mengambil informasi payroll dan asuransi yang tersedia
+ A-->>U: Menampilkan metode pembayaran dan informasi rekening sesuai hak akses
+ U->>A: Mengisi tanggal efektif dan informasi payroll atau asuransi
+ U->>A: Mengisi metode pembayaran dan rincian bank atau rekening
+ opt Mengisi informasi asuransi
+  U->>A: Mengisi jenis atau klasifikasi asuransi
+  opt Rekening asuransi baru tidak diisi lengkap
+   A->>D: Mengambil pemilik dan nomor rekening payroll yang tersedia sebagai nilai bawaan
+  end
+ end
+ A->>D: Memeriksa kepemilikan data dan pilihan metode pembayaran
+ A->>A: Memeriksa metode pembayaran dan pemilik serta nomor rekening baru
+ opt Pemilik atau nomor rekening berubah
+  A->>D: Memeriksa perubahan rekening yang telah diterapkan dalam satu tahun terakhir
+ end
+ alt Data tidak valid atau batas perubahan rekening terpakai
+  A-->>U: Menolak pengajuan dan menampilkan alasan
+ else Data memenuhi ketentuan
+  A->>D: Menyimpan pengajuan untuk persetujuan
+  A-->>U: Menampilkan hasil pengajuan
+ end

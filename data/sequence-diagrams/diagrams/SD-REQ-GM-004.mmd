@@ -1,0 +1,17 @@
+sequenceDiagram
+ title REQ-GM-004 - Mengajukan KPI untuk ditinjau
+ actor U as Employee
+ actor P as Direct Supervisor
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Mengajukan goal plan yang telah disusun
+ A->>D: Memeriksa kepemilikan, periode, status dan aturan templat
+ A->>A: Memeriksa kelengkapan, jumlah dan bobot KPI sesuai aturan templat
+ A->>A: Memeriksa batas bobot cascade sesuai aturan dan pengecualian yang berlaku
+ alt Persyaratan pengajuan tidak terpenuhi
+  A-->>U: Menolak pengajuan dan menampilkan alasan
+ else Persyaratan terpenuhi
+  A->>D: Menyimpan pengajuan dan memajukan tahap peninjauan
+  A-->>U: Menampilkan status pengajuan
+  A-->>P: Menyediakan goal plan untuk ditinjau
+ end

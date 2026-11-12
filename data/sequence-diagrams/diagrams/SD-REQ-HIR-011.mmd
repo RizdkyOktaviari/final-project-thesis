@@ -1,0 +1,21 @@
+sequenceDiagram
+ title REQ-HIR-011 - Mengajukan dan meninjau evaluasi masa percobaan
+actor DH as Department Head
+actor HR as HR Recruitment
+actor LM as LM Requester
+actor HCM as Senior Manager HCM
+participant A as HRIS
+DH->>A: Mengisi dan mengirim evaluasi probation
+A-->>HR: Meneruskan formulir dan mengirim notifikasi
+HR->>A: Meninjau dan menyetujui serta mengatur alur pemeriksa
+alt Evaluasi dikembalikan pada tahap yang berlaku
+ A-->>DH: Memberitahukan evaluasi perlu diperbaiki
+ DH->>A: Memperbaiki dan mengajukan kembali
+ A-->>HR: Meneruskan evaluasi untuk ditinjau kembali
+else Evaluasi berlanjut ke pemeriksa
+ A-->>LM: Mengirim notifikasi peninjauan
+ LM->>A: Mengirim hasil dan umpan balik
+ A-->>HCM: Meneruskan evaluasi dan mengirim notifikasi
+ HCM->>A: Mengirim hasil tinjauan dan umpan balik
+ A-->>HR: Menyediakan hasil untuk dikompilasi
+end

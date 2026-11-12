@@ -1,0 +1,19 @@
+sequenceDiagram
+ title REQ-FND-011 - Membatasi akses aplikasi dan data
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Masuk dan memilih perusahaan yang tersedia
+ A->>D: Memeriksa identitas dan perusahaan yang dapat diakses
+ alt Identitas atau perusahaan tidak diizinkan
+  A-->>U: Menolak akses
+ else Pengguna terautentikasi
+  A-->>U: Membuka aplikasi pada perusahaan yang dipilih
+  U->>A: Meminta fungsi atau data
+  A->>D: Memeriksa izin peran dan ruang lingkup data
+  alt Pengguna memiliki kewenangan
+   A-->>U: Menyediakan fungsi atau data yang diizinkan
+  else Pengguna tidak memiliki kewenangan
+   A-->>U: Menolak permintaan
+  end
+ end

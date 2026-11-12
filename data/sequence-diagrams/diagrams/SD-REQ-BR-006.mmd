@@ -1,0 +1,27 @@
+sequenceDiagram
+ title REQ-BR-006 - Mengajukan dan menyetujui klaim
+ actor U as HR Compensation & Benefit
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ actor E as User
+ E->>A: Mengajukan klaim dan dokumen pendukung
+ A->>D: Memeriksa kewenangan, data rekening payroll aktif, kelayakan, riwayat dan lampiran
+ alt Syarat pengajuan tidak terpenuhi
+  A-->>E: Menolak pengajuan dan menampilkan alasan
+ else Syarat pengajuan terpenuhi
+  A->>D: Menyimpan pengajuan dan membuka proses persetujuan
+  A-->>U: Mengirim notifikasi klaim untuk ditinjau
+  U->>A: Meninjau klaim dan dokumen lalu menyetujui
+  A->>D: Memeriksa kewenangan, aturan nilai manfaat dan sisa hak tanggungan
+  alt Pemeriksaan tidak terpenuhi
+   A-->>U: Menolak keputusan dan menampilkan alasan
+  else Pemeriksaan terpenuhi
+   A->>D: Mencatat keputusan persetujuan
+   alt Masih ada tahap persetujuan
+    A-->>U: Menampilkan status menunggu persetujuan
+   else Persetujuan terakhir selesai
+    A->>D: Menyimpan status disetujui
+    A-->>E: Mengirim pemberitahuan hasil
+   end
+  end
+ end

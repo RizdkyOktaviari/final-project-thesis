@@ -1,0 +1,24 @@
+sequenceDiagram
+ title REQ-PA-002 - Mengisi dan mengajukan penilaian diri
+ actor U as Employee
+ participant A as HRIS
+ participant D as Basis Data Penilaian
+ actor DS as Direct Supervisor
+ U->>A: Membuka formulir penilaian diri
+ A->>D: Memeriksa kepemilikan, periode dan tahap penilaian
+ A-->>U: Menampilkan sasaran, nilai dan bagian formulir
+ U->>A: Mengisi nilai dan komentar pada sasaran atau kompetensi yang tersedia
+ A->>A: Memeriksa nilai sesuai skala pada bagian formulir
+ opt Menyimpan untuk dilanjutkan nanti
+  U->>A: Menyimpan draf penilaian
+  A->>D: Menyimpan perubahan tanpa memajukan tahap
+ end
+ U->>A: Mengajukan penilaian diri
+ A->>D: Memeriksa kelengkapan nilai dan komentar wajib sesuai konfigurasi, tahap dan perubahan terbaru
+ alt Data belum lengkap atau tahap tidak sesuai
+  A-->>U: Menampilkan kesalahan atau konflik untuk diperbaiki
+ else Pengajuan memenuhi ketentuan
+  A->>D: Menyimpan penilaian dan melanjutkan tahap peninjauan
+  A-->>U: Menampilkan hasil pengajuan
+  A-->>DS: Menyediakan penilaian untuk ditinjau
+ end

@@ -1,0 +1,21 @@
+sequenceDiagram
+ title REQ-FND-002 - Mengajukan akses perwakilan
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Memilih pengguna yang akan diwakili dan mengisi rentang masa berlaku
+ U->>A: Mengirim pengajuan proxy dengan pesan bila diperlukan
+ A->>A: Memeriksa urutan tanggal dan memastikan tanggal tidak lewat
+ A->>D: Memeriksa pengguna aktif, perusahaan dan permintaan untuk pasangan pengguna yang bertumpang tindih
+ alt Data tidak sah atau pengajuan bertumpang tindih
+  A-->>U: Menolak pengajuan dan menampilkan alasan
+ else Data memenuhi ketentuan
+  A->>D: Memeriksa konfigurasi persetujuan otomatis
+  alt Persetujuan otomatis aktif
+   A->>D: Menyimpan pengajuan sebagai disetujui dan menandai akses aktif
+  else Persetujuan otomatis tidak aktif
+   A->>D: Menyimpan pengajuan sebagai menunggu persetujuan
+  end
+  A->>D: Mencatat riwayat pengajuan
+  A-->>U: Menampilkan hasil pengajuan
+ end

@@ -1,0 +1,16 @@
+sequenceDiagram
+ title KON-BR-002 - Kebijakan bantuan dan hubungan data
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ U->>A: Membuat klaim bantuan pendidikan
+ A->>D: Mengambil data pegawai, masa kerja dan tanggungan
+ A->>A: Menentukan pilihan tahun ajaran berjalan dan tahun ajaran sebelumnya
+ U->>A: Memilih manfaat, periode dan tanggungan
+ A->>D: Memeriksa klaim tanggungan oleh pegawai lain pada periode yang sama
+ alt Tanggungan telah diklaim pegawai lain
+  A-->>U: Menolak klaim dan menampilkan alasan
+ else Tidak ditemukan klaim yang bertentangan
+  A->>D: Memeriksa kelayakan, tarif pendidikan dan sisa hak tanggungan
+  A-->>U: Menampilkan hasil pemeriksaan
+ end

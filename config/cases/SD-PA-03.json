@@ -1,0 +1,17 @@
+{
+  "id": "SD-PA-03",
+  "requirement_ids": [
+    "REQ-PA-003"
+  ],
+  "requirement_files": [
+    "data/requirements text/07-pmgm-performance-assessment.md"
+  ],
+  "diagram_file": "data/sequence-diagrams/diagrams/SD-PA-03.mmd",
+  "contract": {
+    "scope_complete": false,
+    "allow_technical_refinement": true,
+    "closed_world": false,
+    "ordering": "shared_lifeline",
+    "assumptions": []
+  }
+}

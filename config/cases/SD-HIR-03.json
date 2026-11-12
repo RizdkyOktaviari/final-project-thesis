@@ -1,0 +1,17 @@
+{
+  "id": "SD-HIR-03",
+  "requirement_ids": [
+    "REQ-HIR-003"
+  ],
+  "requirement_files": [
+    "data/requirements text/04-ec-manage-hiring.md"
+  ],
+  "diagram_file": "data/sequence-diagrams/diagrams/SD-HIR-03.mmd",
+  "contract": {
+    "scope_complete": false,
+    "allow_technical_refinement": true,
+    "closed_world": false,
+    "ordering": "shared_lifeline",
+    "assumptions": []
+  }
+}

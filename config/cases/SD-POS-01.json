@@ -1,0 +1,17 @@
+{
+  "id": "SD-POS-01",
+  "requirement_ids": [
+    "REQ-POS-001"
+  ],
+  "requirement_files": [
+    "data/requirements text/06-ec-position-management.md"
+  ],
+  "diagram_file": "data/sequence-diagrams/diagrams/SD-POS-01.mmd",
+  "contract": {
+    "scope_complete": false,
+    "allow_technical_refinement": true,
+    "closed_world": false,
+    "ordering": "shared_lifeline",
+    "assumptions": []
+  }
+}

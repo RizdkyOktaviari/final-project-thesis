@@ -1,0 +1,17 @@
+sequenceDiagram
+ title REQ-BR-009 - Menarik pengajuan
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Benefit
+ actor HR as HR Compensation & Benefit
+ U->>A: Memilih klaim dan mengisi alasan penarikan
+ A->>D: Memeriksa kepemilikan, kewenangan dan status klaim
+ alt Alasan kosong atau penarikan tidak diizinkan
+  A-->>U: Menolak penarikan dan menampilkan alasan
+ else Klaim berstatus draf atau Send Back dan penarikan diizinkan
+  A->>D: Menghentikan alur bila sudah berjalan dan mengubah status menjadi Withdrawn
+  A->>D: Mencatat alasan penarikan dan melepas pembatas klaim
+  A-->>U: Menampilkan hasil penarikan
+  A-->>HR: Mengirim notifikasi penarikan sesuai konfigurasi
+  Note over A,D: Klaim Withdrawn tidak dapat diproses kembali
+ end

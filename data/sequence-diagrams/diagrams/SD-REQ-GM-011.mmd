@@ -1,0 +1,11 @@
+sequenceDiagram
+ title REQ-GM-011 - Mengirim pengingat bertingkat menjelang tenggat
+ actor U as Direct Supervisor
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ A->>D: Memeriksa aturan pengingat dan goal plan yang belum ditindaklanjuti
+ alt Jadwal dan penerima pengingat memenuhi ketentuan
+  A-->>U: Mengirim pengingat sesuai aturan dan penerima yang berlaku
+ else Belum memenuhi ketentuan pengingat
+  A->>A: Menunggu jadwal berikutnya
+ end

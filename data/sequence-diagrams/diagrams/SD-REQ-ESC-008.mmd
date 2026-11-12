@@ -1,0 +1,18 @@
+sequenceDiagram
+ title REQ-ESC-008 - Menarik pengajuan ESC
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ actor HR as HR Admin
+ U->>A: Memilih penarikan pengajuan miliknya
+ A->>D: Memeriksa pengaju, status, tahap proses dan penguncian aktif
+ alt Penarikan tidak diizinkan pada tahap saat ini
+  A-->>U: Menolak penarikan dan menampilkan alasan
+ else Penarikan diizinkan
+  Note over A,D: Penarikan dapat dilakukan saat revisi pengaju atau saat pemeriksaan OD atau HR masih menunggu
+  A->>D: Menghentikan proses dan menyimpan status Withdrawn
+  A->>D: Melepaskan penguncian aktif dan mencatat aktivitas
+  A-->>U: Menampilkan status pengajuan ditarik
+  A-->>HR: Mengirim notifikasi sesuai konfigurasi penerima
+  Note over A,D: Pengajuan yang ditarik tidak dapat diajukan ulang
+ end

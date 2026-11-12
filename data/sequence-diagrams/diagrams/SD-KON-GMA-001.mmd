@@ -1,0 +1,24 @@
+sequenceDiagram
+ title KON-GMA-001 - Membedakan penyimpanan draf dari pengajuan KPI
+ actor U as Employee
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Membuka goal plan dan mengisi KPI
+ A->>D: Memeriksa status, aturan template dan kelayakan pembuatan KPI
+ alt Tidak memenuhi syarat pembuatan KPI
+  A-->>U: Menampilkan syarat yang belum terpenuhi
+ else Dapat menyimpan KPI
+  U->>A: Menyimpan KPI sebagai draf
+  A->>D: Menyimpan KPI tanpa mengajukan goal plan
+  A-->>U: Menampilkan KPI tersimpan
+  opt User memilih mengajukan goal plan
+   U->>A: Mengajukan goal plan
+   A->>D: Memeriksa jumlah dan bobot sesuai aturan yang berlaku
+   alt Validasi pengajuan tidak terpenuhi
+    A-->>U: Meminta perbaikan KPI
+   else Validasi pengajuan terpenuhi
+    A->>D: Mencatat pengajuan goal plan
+    A-->>U: Menampilkan status pengajuan
+   end
+  end
+ end

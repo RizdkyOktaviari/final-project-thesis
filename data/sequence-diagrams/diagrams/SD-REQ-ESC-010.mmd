@@ -1,0 +1,21 @@
+sequenceDiagram
+ title REQ-ESC-010 - Memantau dan mencari pengajuan ESC
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Perubahan Status
+ U->>A: Membuka pemantauan atau riwayat pengajuan ESC
+ A->>D: Memeriksa kewenangan dan ruang lingkup perusahaan
+ A->>D: Mengambil pengajuan beserta status, tahap dan penanggung jawab
+ A-->>U: Menampilkan daftar pengajuan yang dapat diakses
+ opt Mencari atau menyaring pengajuan
+  U->>A: Memilih jenis ESC, status atau tanggal efektif pada daftar pengajuan
+  A->>D: Mengambil pengajuan milik pengaju sesuai pilihan
+  A-->>U: Menampilkan daftar hasil penyaringan
+ end
+ U->>A: Memilih pengajuan untuk melihat perkembangannya
+ A->>D: Memeriksa akses terhadap rincian pengajuan
+ alt Pengguna berwenang
+  A-->>U: Menampilkan rincian dan tahap proses yang tersedia
+ else Pengguna tidak berwenang
+  A-->>U: Menolak akses rincian
+ end

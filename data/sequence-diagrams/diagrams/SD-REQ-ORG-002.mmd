@@ -1,0 +1,16 @@
+sequenceDiagram
+ title REQ-ORG-002 - Melihat struktur organisasi pada tanggal tertentu
+ actor U as User
+ participant A as HRIS
+ participant D as Basis Data Struktur Organisasi
+ U->>A: Memilih pegawai dan tanggal bagan organisasi
+ A->>D: Mengambil data kepegawaian dan pekerjaan yang berlaku pada tanggal pilihan
+ A->>D: Mengambil hubungan posisi untuk menyusun hierarki pegawai
+ alt Data pegawai atau posisi tidak ditemukan pada tanggal pilihan
+  A-->>U: Menampilkan bahwa data bagan tidak tersedia
+ else Data ditemukan
+  A-->>U: Menampilkan bagan pegawai sesuai data yang tersedia
+  U->>A: Memilih pegawai pada bagan
+  A-->>U: Menampilkan rincian pegawai yang tersedia
+ end
+ Note over A,D: Pemilihan tanggal digunakan untuk data kepegawaian dan pekerjaan; riwayat hubungan induk posisi belum dipastikan.

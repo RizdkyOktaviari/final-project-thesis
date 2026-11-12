@@ -1,0 +1,17 @@
+sequenceDiagram
+ title REQ-FND-013 - Memvalidasi dan mengimpor data migrasi
+ actor U as Administrator
+ participant A as HRIS
+ participant D as Basis Data Foundation
+ U->>A: Menyediakan data sumber dan memilih konfigurasi migrasi
+ U->>A: Meminta validasi data sebelum impor
+ A->>A: Memeriksa data terhadap konfigurasi migrasi
+ alt Validasi gagal
+  A-->>U: Menampilkan daftar kesalahan untuk diperbaiki
+ else Validasi berhasil
+  A-->>U: Menampilkan hasil validasi
+  U->>A: Memulai proses migrasi
+  A->>D: Memproses data sesuai urutan dan konfigurasi migrasi
+  A->>D: Mencatat status, hasil dan kesalahan proses
+  A-->>U: Menyediakan hasil pemantauan migrasi
+ end

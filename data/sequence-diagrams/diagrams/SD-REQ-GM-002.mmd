@@ -1,0 +1,19 @@
+sequenceDiagram
+ title REQ-GM-002 - Membuat dan menyimpan KPI
+ actor U as Employee
+ participant A as HRIS
+ participant D as Basis Data Goal Plan
+ U->>A: Membuka goal plan dan mengisi KPI
+ A->>D: Memeriksa identitas, periode dan status goal plan
+ A->>D: Memeriksa aturan templat, jenjang posisi dan bobot cascade yang diterima
+ alt Pembuatan KPI manual belum diizinkan
+  A-->>U: Menampilkan persyaratan cascade
+ else Pembuatan KPI diizinkan
+  A->>A: Memeriksa data, jumlah KPI dan batas bobot sesuai templat
+  alt Data tidak memenuhi ketentuan
+   A-->>U: Menampilkan kesalahan untuk diperbaiki
+  else Data memenuhi ketentuan
+   A->>D: Menyimpan KPI dan riwayat tindakan
+   A-->>U: Menampilkan KPI yang tersimpan
+  end
+ end
