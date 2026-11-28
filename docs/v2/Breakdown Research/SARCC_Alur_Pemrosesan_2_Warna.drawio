@@ -1,0 +1,206 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="sarcc" name="SARCC - Alur Pemrosesan">
+    <mxGraphModel dx="2619" dy="1439" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2250" pageHeight="1650" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sarcc_n8" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1;fontColor=#234665;fontSize=14;fontStyle=1;fontFamily=Arial;dashed=1;dashPattern=6 5;" value="" vertex="1">
+          <mxGeometry height="137" width="2177" x="33" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n10" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1;fontColor=#234665;fontSize=14;fontStyle=1;fontFamily=Arial;dashed=1;dashPattern=6 5;" value="" vertex="1">
+          <mxGeometry height="325" width="2177" x="33" y="263" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n12" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1;fontColor=#234665;fontSize=14;fontStyle=1;fontFamily=Arial;dashed=1;dashPattern=6 5;" value="" vertex="1">
+          <mxGeometry height="397" width="2177" x="33" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n14" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1;fontColor=#234665;fontSize=14;fontStyle=1;fontFamily=Arial;dashed=1;dashPattern=6 5;" value="" vertex="1">
+          <mxGeometry height="150" width="2177" x="33" y="1018" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n16" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1;fontColor=#234665;fontSize=14;fontStyle=1;fontFamily=Arial;dashed=1;dashPattern=6 5;" value="" vertex="1">
+          <mxGeometry height="206" width="2177" x="33" y="1182" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n18" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1;fontColor=#234665;fontSize=14;fontStyle=1;fontFamily=Arial;dashed=1;dashPattern=6 5;" value="" vertex="1">
+          <mxGeometry height="296" width="2177" x="33" y="1402" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n20" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1;fontColor=#234665;fontSize=14;fontStyle=1;fontFamily=Arial;dashed=1;dashPattern=6 5;" value="" vertex="1">
+          <mxGeometry height="149" width="2177" x="33" y="1710" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n9" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#234665;strokeColor=#234665;fontColor=#FFFFFF;fontSize=15;fontStyle=1;fontFamily=Arial;" value="1. Input" vertex="1">
+          <mxGeometry height="48" width="232" x="52" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n11" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#234665;strokeColor=#234665;fontColor=#FFFFFF;fontSize=15;fontStyle=1;fontFamily=Arial;" value="2. Representation" vertex="1">
+          <mxGeometry height="48" width="232" x="52" y="401" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n13" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#234665;strokeColor=#234665;fontColor=#FFFFFF;fontSize=15;fontStyle=1;fontFamily=Arial;" value="3. Correspondence" vertex="1">
+          <mxGeometry height="48" width="232" x="52" y="741" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n15" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#234665;strokeColor=#234665;fontColor=#FFFFFF;fontSize=15;fontStyle=1;fontFamily=Arial;" value="4. Verification" vertex="1">
+          <mxGeometry height="48" width="232" x="52" y="1069" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n17" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#234665;strokeColor=#234665;fontColor=#FFFFFF;fontSize=15;fontStyle=1;fontFamily=Arial;" value="5. Consistency Checking" vertex="1">
+          <mxGeometry height="48" width="232" x="52" y="1261" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n19" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#234665;strokeColor=#234665;fontColor=#FFFFFF;fontSize=15;fontStyle=1;fontFamily=Arial;" value="6. Findings Review" vertex="1">
+          <mxGeometry height="48" width="232" x="52" y="1526" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n21" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#234665;strokeColor=#234665;fontColor=#FFFFFF;fontSize=15;fontStyle=1;fontFamily=Arial;" value="7. Reporting" vertex="1">
+          <mxGeometry height="48" width="232" x="52" y="1760" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n22" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Functional Requirement&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Natural language / Use Case Specification&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="550" x="415" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n23" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Sequence Diagram&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Mermaid sequenceDiagram&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="550" x="1355" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n24" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Agent 1: Requirements Extractor&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Extract behavior units + source evidence&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="550" x="415" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n25" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Python SD Parser&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Extract participants, messages, fragment branches&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="550" x="1355" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n26" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#234665;strokeColor=#234665;strokeWidth=1.8;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;FR Intermediate Representation&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#FFFFFF;&quot;&gt;actor, action, target, modality, negation, flow, condition, precedence&lt;/div&gt;" vertex="1">
+          <mxGeometry height="73" width="550" x="415" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n27" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#234665;strokeColor=#234665;strokeWidth=1.8;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;SD Intermediate Representation&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#FFFFFF;&quot;&gt;sender, receiver, message, guard, branch, precedence&lt;/div&gt;" vertex="1">
+          <mxGeometry height="73" width="550" x="1355" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-8" edge="1" parent="1" source="sarcc_n28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#234665;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#234665;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="AKX8RBEHuEDx3r90jTLx-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n28" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Python IR Validator&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Schema, IDs, references, processing status&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="550" x="884" y="509" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n29" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Agent 2: Semantic Mapping&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Candidate correspondence + evidence references&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="550" x="884" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n30" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Agent 3: Mapping Verifier&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Verify with original FR text + SD code&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76" width="550" x="884" y="1039" as="geometry" />
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-1" edge="1" parent="1" source="sarcc_n31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=5 4;strokeColor=#234665;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#234665;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="sarcc_n32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n31" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#234665;strokeColor=#234665;strokeWidth=1.8;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Verified Mappings&lt;/div&gt;&lt;div style=&quot;font-size: 13px; color: rgb(255, 255, 255); line-height: 30%;&quot;&gt;&lt;p&gt;&lt;em&gt;Only verified correspondences support attribute comparisons;&amp;nbsp;&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;unmapped behaviors are evaluated separately.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="69" width="520" x="1524" y="1042" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n32" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Python Rule Checker R1-R10&lt;/div&gt;&lt;div style=&quot;font-size: 13px; line-height: 1.3; color: rgb(35, 70, 101);&quot;&gt;Verified IR + Verified mapping&lt;/div&gt;" vertex="1">
+          <mxGeometry height="73" width="550" x="884" y="1199" as="geometry" />
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-2" edge="1" parent="1" source="sarcc_n33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#234665;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#234665;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="sarcc_n34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n33" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#234665;strokeColor=#234665;strokeWidth=1.8;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Candidate Findings&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#FFFFFF;&quot;&gt;Rule, category, element IDs, evidence&lt;/div&gt;" vertex="1">
+          <mxGeometry height="63" width="550" x="884" y="1306" as="geometry" />
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-3" edge="1" parent="1" source="sarcc_n34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#234665;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#234665;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="sarcc_n37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-4" connectable="0" parent="AKX8RBEHuEDx3r90jTLx-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Arial;fontColor=#234665;labelBackgroundColor=#FFFFFF;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.0699" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sarcc_n34" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rhombus;shape=rhombus;perimeter=rhombusPerimeter;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Escalate?&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Python Escalation Policy&lt;/div&gt;" vertex="1">
+          <mxGeometry height="156" width="284" x="1017" y="1441" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n35" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Agent 4: Technical Consistency Reviewer&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Only selected findings (no ground truth)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="540" x="1550" y="1421" as="geometry" />
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-5" edge="1" parent="1" source="sarcc_n36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;strokeColor=#234665;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#234665;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="sarcc_n37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n36" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Python Review Response Validator&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Check statuses, IDs and source evidence&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="540" x="1550" y="1544" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n37" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Python Finalizer&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Deduplicate and determine final status&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="575" x="871" y="1726" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_n38" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#234665;strokeColor=#234665;strokeWidth=1.8;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Traceable Findings + Final Status&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#FFFFFF;&quot;&gt;CONSISTENT / INCONSISTENT / UNDETERMINED&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="550" x="1540" y="1726" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_e1" edge="1" parent="1" source="sarcc_n22" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;" target="sarcc_n24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_e2" edge="1" parent="1" source="sarcc_n23" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;" target="sarcc_n25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_e3" edge="1" parent="1" source="sarcc_n24" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;" target="sarcc_n26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_e4" edge="1" parent="1" source="sarcc_n25" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;" target="sarcc_n27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_e5" edge="1" parent="1" source="sarcc_n26" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;align=center;verticalAlign=middle;fontSize=11;" target="sarcc_n28" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="492" />
+              <mxPoint x="1159" y="492" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sarcc_e6" edge="1" parent="1" source="sarcc_n27" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;" target="sarcc_n28" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1630" y="493" />
+              <mxPoint x="1159" y="493" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sarcc_e8" edge="1" parent="1" source="sarcc_n29" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;" target="sarcc_n30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_e9" edge="1" parent="1" source="sarcc_n30" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;" target="sarcc_n31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_e10" edge="1" parent="1" source="sarcc_n30" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;" target="sarcc_n32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_e12" edge="1" parent="1" source="sarcc_n32" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;" target="sarcc_n33" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_e14" edge="1" parent="1" source="sarcc_n34" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;" target="sarcc_n35" value="YES">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1438" y="1519" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sarcc_e15" edge="1" parent="1" source="sarcc_n35" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;" target="sarcc_n36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sarcc_e18" edge="1" parent="1" source="sarcc_n37" style="edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontColor=#234665;labelBackgroundColor=#FFFFFF;fontFamily=Arial;" target="sarcc_n38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-13" edge="1" parent="1" source="AKX8RBEHuEDx3r90jTLx-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#234665;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#234665;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="AKX8RBEHuEDx3r90jTLx-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-14" connectable="0" parent="AKX8RBEHuEDx3r90jTLx-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Arial;fontColor=#234665;labelBackgroundColor=#FFFFFF;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.1118" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-7" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rhombus;shape=rhombus;perimeter=rhombusPerimeter;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Valid?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="156" width="284" x="1017" y="627" as="geometry" />
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-10" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#234665;strokeColor=#234665;strokeWidth=1.8;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Verified IR&lt;/div&gt;&lt;div style=&quot;font-size: 13px; color: rgb(255, 255, 255); line-height: 30%;&quot;&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="69" width="520" x="899" y="831" as="geometry" />
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-12" edge="1" parent="1" source="AKX8RBEHuEDx3r90jTLx-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#234665;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#234665;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="sarcc_n29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-15" edge="1" parent="1" source="AKX8RBEHuEDx3r90jTLx-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#234665;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#234665;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="sarcc_n24">
+          <mxGeometry relative="1" x="-0.0466" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="705" />
+              <mxPoint x="370" y="323" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AKX8RBEHuEDx3r90jTLx-16" connectable="0" parent="AKX8RBEHuEDx3r90jTLx-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Arial;fontColor=#234665;labelBackgroundColor=#FFFFFF;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.8057" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

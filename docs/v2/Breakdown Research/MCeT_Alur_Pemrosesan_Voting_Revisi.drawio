@@ -1,0 +1,285 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="mcet" name="MCeT - Alur Pemrosesan">
+    <mxGraphModel dx="1644" dy="903" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2060" pageHeight="1420" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mcet_n10" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1;dashed=1;fontColor=#234665;fontSize=15;fontFamily=Arial;dashPattern=6 5;" value="" vertex="1">
+          <mxGeometry height="610" width="548" x="75" y="297" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n11" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1;dashed=1;fontColor=#234665;fontSize=15;fontFamily=Arial;dashPattern=6 5;" value="" vertex="1">
+          <mxGeometry height="610" width="548" x="752" y="297" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n12" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1;dashed=1;fontColor=#234665;fontSize=15;fontFamily=Arial;dashPattern=6 5;" value="" vertex="1">
+          <mxGeometry height="610" width="560" x="1420" y="297" as="geometry" />
+        </mxCell>
+        <mxCell id="src_req_to_hol" edge="1" parent="1" source="mcet_n8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.42;entryDx=0;entryDy=0;" target="mcet_n16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="626" y="283" />
+              <mxPoint x="626" y="514" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="src_sd_to_hol" edge="1" parent="1" source="mcet_n9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" target="mcet_n16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="661" y="271" />
+              <mxPoint x="661" y="542" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="src_sd_to_extract" edge="1" parent="1" source="mcet_n9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="mcet_n18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1315" y="288" />
+              <mxPoint x="1315" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="src_req_to_extract" edge="1" parent="1" source="mcet_n8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mcet_n21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1382" y="283" />
+              <mxPoint x="1382" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="src_req_to_p2" edge="1" parent="1" source="mcet_n8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=5 4;" target="mcet_n19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="735" y="294" />
+              <mxPoint x="735" y="519" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="src_sd_to_p2" edge="1" parent="1" source="mcet_n9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.74;entryDx=0;entryDy=0;dashed=1;dashPattern=5 4;" target="mcet_n19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1328" y="296" />
+              <mxPoint x="1328" y="538" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="src_sd_to_p4" edge="1" parent="1" source="mcet_n9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.66;entryDx=0;entryDy=0;dashed=1;dashPattern=5 4;" target="mcet_n22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1390" y="296" />
+              <mxPoint x="1390" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dia_extract_check" edge="1" parent="1" source="mcet_n18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="mcet_n19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="req_extract_check" edge="1" parent="1" source="mcet_n21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="mcet_n22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hol_check_resp" edge="1" parent="1" source="mcet_n16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="hol_responses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hol_resp_vote" edge="1" parent="1" source="hol_responses" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="hol_votes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hol_vote_issue" edge="1" parent="1" source="hol_votes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="mcet_n17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dia_check_resp" edge="1" parent="1" source="mcet_n19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dia_responses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dia_resp_vote" edge="1" parent="1" source="dia_responses" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dia_votes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dia_vote_issue" edge="1" parent="1" source="dia_votes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="mcet_n20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="req_check_resp" edge="1" parent="1" source="mcet_n22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="req_responses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="req_resp_vote" edge="1" parent="1" source="req_responses" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="req_votes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="req_vote_bad" edge="1" parent="1" source="req_votes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.35;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="mcet_n23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1707" y="789" />
+              <mxPoint x="1568" y="789" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="req_vote_good" edge="1" parent="1" source="req_votes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.65;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="OzV4S7cuGh3FYQJjQ4vs-1">
+          <mxGeometry relative="1" x="0.0209" as="geometry">
+            <Array as="points">
+              <mxPoint x="1707" y="776" />
+              <mxPoint x="1707" y="794" />
+              <mxPoint x="1838.5" y="794" />
+            </Array>
+            <mxPoint x="1838.5" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="holistic_to_x" edge="1" parent="1" source="mcet_n17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="mcet_n26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="352" y="1025" />
+              <mxPoint x="572" y="1025" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="diagram_to_x" edge="1" parent="1" source="mcet_n20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="mcet_n27">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1026" y="1034" />
+              <mxPoint x="1212" y="1034" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="correct_to_x1" edge="1" parent="1" source="OzV4S7cuGh3FYQJjQ4vs-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=5 4;" target="mcet_n26">
+          <mxGeometry relative="1" x="0.0019" as="geometry">
+            <Array as="points">
+              <mxPoint x="1838.5" y="1013" />
+              <mxPoint x="316" y="1013" />
+              <mxPoint x="316" y="1100" />
+            </Array>
+            <mxPoint x="1838.5" y="871" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="correct_to_x2" edge="1" parent="1" source="OzV4S7cuGh3FYQJjQ4vs-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.54;entryDx=0;entryDy=0;dashed=1;dashPattern=5 4;" target="mcet_n27">
+          <mxGeometry relative="1" x="0.0063" as="geometry">
+            <Array as="points">
+              <mxPoint x="1838.5" y="1038" />
+              <mxPoint x="1460" y="1038" />
+              <mxPoint x="1460" y="1104.4" />
+            </Array>
+            <mxPoint x="1838.5" y="871" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x1_to_merge" edge="1" parent="1" source="mcet_n26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.24;entryY=0;entryDx=0;entryDy=0;" target="mcet_n28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="572" y="1200" />
+              <mxPoint x="924" y="1200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x2_to_merge" edge="1" parent="1" source="mcet_n27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.78;entryY=0;entryDx=0;entryDy=0;" target="mcet_n28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1212" y="1200" />
+              <mxPoint x="1150" y="1200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="req_issues_to_merge" edge="1" parent="1" source="mcet_n23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.88;entryY=0;entryDx=0;entryDy=0;" target="mcet_n28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1568" y="1188" />
+              <mxPoint x="1192" y="1188" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="merge_to_final" edge="1" parent="1" source="mcet_n28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#234665;strokeWidth=1.8;fontColor=#234665;fontFamily=Arial;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mcet_n29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#234665;fontSize=26;fontStyle=1;fontFamily=Arial;" value="MCeT | Alur Pemrosesan" vertex="1">
+          <mxGeometry height="46" width="1940" x="60" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n3" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Input&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="108" x="330" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n4" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Process&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="108" x="565" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n5" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Subprocess&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="150" x="800" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n6" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rhombus;shape=rhombus;perimeter=rhombusPerimeter;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Decision&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="108" x="1035" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n7" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#234665;strokeColor=#234665;strokeWidth=1.8;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Output&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="108" x="1270" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n8" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Requirements Text&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Natural-language requirements&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="420" x="440" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n9" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;PlantUML Sequence Diagram&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Representasi tekstual SD&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="420" x="1130" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n14" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#234665;strokeColor=#234665;fontColor=#FFFFFF;fontSize=18;fontStyle=1;fontFamily=Arial;" value="Diagram-atom perspective" vertex="1">
+          <mxGeometry height="42" width="514" x="769" y="312" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n15" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#234665;strokeColor=#234665;fontColor=#FFFFFF;fontSize=18;fontStyle=1;fontFamily=Arial;" value="Requirement-atom perspective" vertex="1">
+          <mxGeometry height="42" width="526" x="1437" y="312" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n13" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#234665;strokeColor=#234665;fontColor=#FFFFFF;fontSize=18;fontStyle=1;fontFamily=Arial;" value="Holistic perspective" vertex="1">
+          <mxGeometry height="42" width="512" x="93" y="312" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n16" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;P-1 Holistic Check&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Full requirements vs full SD; prompt P-1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="385" x="160" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n17" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#234665;strokeColor=#234665;strokeWidth=1.8;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Holistic Issues&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#FFFFFF;&quot;&gt;Issues retained after LLM voting&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="385" x="160" y="804" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n18" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Diagram-atom extraction&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Parser: message + participants&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="413" x="820" y="384" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n19" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;P-2 Diagram-atom Check&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Each atom vs full requirements + SD context&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="413" x="820" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n20" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#234665;strokeColor=#234665;strokeWidth=1.8;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Diagram-atom Issues&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#FFFFFF;&quot;&gt;Issues retained after LLM voting&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="413" x="820" y="804" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n21" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;P-3 Requirement-atom extraction&lt;/div&gt;&lt;div style=&quot;font-size: 13px; line-height: 1.3; color: rgb(35, 70, 101);&quot;&gt;LLM breaksdown requirements to smaller units,&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-size: 13px; line-height: 1.3; color: rgb(35, 70, 101);&quot;&gt;each containing a single action.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="400" x="1507" y="384" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n22" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;P-4 Requirement-atom Check&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Each requirement-atom vs entire SD&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="400" x="1507" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n23" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#234665;strokeColor=#234665;strokeWidth=1.8;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Requirement-atom issues&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#FFFFFF;&quot;&gt;Retained unchanged in MCeT-X&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="237" x="1450" y="804" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n25" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=5;fillColor=#234665;strokeColor=#234665;fontColor=#FFFFFF;fontSize=18;fontStyle=1;fontFamily=Arial;" value="MCeT-X" vertex="1">
+          <mxGeometry height="44" width="190" x="75" y="953" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n26" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Cross-check holistic issues&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Against correct requirement-atoms&lt;/div&gt;" vertex="1">
+          <mxGeometry height="86" width="435" x="355" y="1058" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n27" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Cross-check diagram-atom issues&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Against correct requirement-atoms&lt;/div&gt;" vertex="1">
+          <mxGeometry height="86" width="435" x="995" y="1058" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n28" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Combine retained issues&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;Plus requirement-atom issues&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="415" x="825" y="1245" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_n29" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#234665;strokeColor=#234665;strokeWidth=1.8;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;Final issue list&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#FFFFFF;&quot;&gt;Combined cross-checked issues&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="440" x="1413" y="1245" as="geometry" />
+        </mxCell>
+        <mxCell id="hol_responses" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;5 LLM Responses&lt;/div&gt;&lt;div style=&quot;font-size: 13px; line-height: 1.3; color: rgb(35, 70, 101);&quot;&gt;same P-1 prompt;&amp;nbsp;and complete FR–SD pair&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="385" x="160" y="603" as="geometry" />
+        </mxCell>
+        <mxCell id="hol_votes" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;LLM Voting Aggregation&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;1 additional LLM call; retain issues in 3/5&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="385" x="160" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="dia_responses" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;5 LLM Responses&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;same P-2 prompt; per diagram-atom&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="413" x="820" y="603" as="geometry" />
+        </mxCell>
+        <mxCell id="dia_votes" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;LLM Voting Aggregation&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;1 additional LLM call; retain issues in 3/5&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="413" x="820" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="req_responses" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=mxgraph.flowchart.predefined_process;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.7;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;5 LLM Responses&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;same P-4 prompt; per requirement-atom&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="400" x="1507" y="603" as="geometry" />
+        </mxCell>
+        <mxCell id="req_votes" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;rounded=1;arcSize=9;fillColor=#FFFFFF;strokeColor=#234665;strokeWidth=1.6;fontColor=#234665;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;LLM Voting Aggregation&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.3;color:#234665;&quot;&gt;1 additional LLM call; retain issues in 3/5&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="400" x="1507" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_x_note" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#234665;fontSize=17;fontStyle=0;fontFamily=Arial;" value="Authority-based cross-checking + issue aggregation" vertex="1">
+          <mxGeometry height="44" width="830" x="290" y="953" as="geometry" />
+        </mxCell>
+        <mxCell id="mcet_config_note" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#234665;fontSize=14;fontStyle=0;fontFamily=Arial;" value="MCeT-A: LLM voting within each check  |  MCeT-X: separate authority-based cross-check (not voting)" vertex="1">
+          <mxGeometry height="37" width="1875" x="90" y="1348" as="geometry" />
+        </mxCell>
+        <mxCell id="OzV4S7cuGh3FYQJjQ4vs-1" parent="1" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;glass=0;shadow=0;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.13;fillColor=#234665;strokeColor=#234665;strokeWidth=1.8;fontColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="&lt;div style=&quot;font-size:15px;font-weight:600;&quot;&gt;&lt;div&gt;Correct requirement-atoms&lt;/div&gt;&lt;div style=&quot;font-weight: 400; font-size: 13px; line-height: 1.3;&quot;&gt;No issues reported&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="237" x="1720" y="800" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
