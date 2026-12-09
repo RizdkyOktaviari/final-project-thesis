@@ -1,0 +1,226 @@
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="lbf" name="LBF-UML - Method Implementation">
+    <mxGraphModel dx="1717" dy="1013" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1320" pageHeight="1480" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" value="Method Implementation" />
+        <mxCell id="layer_input" connectable="0" parent="1" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=0;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="175" width="1288" x="16" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="header_input" connectable="0" parent="layer_input" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=0;strokeWidth=2;html=0;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=8;" value="1. Input&#xa;Layer" vertex="1">
+          <mxGeometry height="175" width="190" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n18" parent="layer_input" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.055;strokeWidth=1.8;html=0;fontSize=20;fontStyle=1;align=center;verticalAlign=top;whiteSpace=wrap;spacing=0;spacingTop=14.0;spacingLeft=24;spacingRight=24;overflow=visible;collapsible=0;recursiveResize=0;" value="Unified Modeling Language User Models (UML-UM)" vertex="1">
+          <mxGeometry height="127" width="1044" x="218" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n18_body_1" connectable="0" parent="lbf_n18" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Use Case Model (UCM); Class Model (CM); Activity Model (AM);" vertex="1">
+          <mxGeometry height="22" width="911.16" x="66.42" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n18_body_2" connectable="0" parent="lbf_n18" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Sequence Model (SM); State Model (STM)" vertex="1">
+          <mxGeometry height="22" width="911.16" x="66.42" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n18_body_3" connectable="0" parent="lbf_n18" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="ObjectTag is assigned by the modeler in UCM textual descriptions." vertex="1">
+          <mxGeometry height="22" width="911.16" x="66.42" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_representation" connectable="0" parent="1" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=0;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="420" width="1288" x="16" y="273" as="geometry" />
+        </mxCell>
+        <mxCell id="header_representation" connectable="0" parent="layer_representation" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=0;strokeWidth=2;html=0;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=8;" value="2. Representation&#xa;Layer" vertex="1">
+          <mxGeometry height="420" width="190" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n19" parent="layer_representation" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=1;arcSize=8;strokeWidth=1.8;html=0;fontSize=20;fontStyle=1;align=center;verticalAlign=top;whiteSpace=wrap;spacing=0;spacingTop=11.5;spacingLeft=24;spacingRight=24;overflow=visible;collapsible=0;recursiveResize=0;" value="Export Models" vertex="1">
+          <mxGeometry height="100" width="456" x="218" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n19_body_1" connectable="0" parent="lbf_n19" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Use Modelio to export UML-UM," vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="44.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n19_body_2" connectable="0" parent="lbf_n19" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="including ObjectTag annotations." vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="66.5" as="geometry" />
+        </mxCell>
+        <mxCell id="xmi" parent="layer_representation" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.055;strokeWidth=1.8;html=0;fontSize=20;fontStyle=1;align=center;verticalAlign=top;whiteSpace=wrap;spacing=0;spacingTop=11.5;spacingLeft=24;spacingRight=24;overflow=visible;collapsible=0;recursiveResize=0;" value="XML Metadata Interchange Files (XMI)" vertex="1">
+          <mxGeometry height="100" width="500" x="762" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="xmi_body_1" connectable="0" parent="xmi" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="UML elements, relationships," vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="44.5" as="geometry" />
+        </mxCell>
+        <mxCell id="xmi_body_2" connectable="0" parent="xmi" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="and ObjectTag annotations." vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="66.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n20" parent="layer_representation" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=1;arcSize=8;strokeWidth=1.8;html=0;fontSize=20;fontStyle=1;align=center;verticalAlign=top;whiteSpace=wrap;spacing=0;spacingTop=29.5;spacingLeft=24;spacingRight=24;overflow=visible;collapsible=0;recursiveResize=0;" value="Parse and Extract Model Elements" vertex="1">
+          <mxGeometry height="224" width="456" x="218" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n20_body_1" connectable="0" parent="lbf_n20" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Parse XMI with Python." vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="62.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n20_body_2" connectable="0" parent="lbf_n20" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Locate classes, attributes, methods," vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="84.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n20_body_3" connectable="0" parent="lbf_n20" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="associations, and behavior elements." vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="106.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n20_body_4" connectable="0" parent="lbf_n20" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Identify relevant elements and" vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="128.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n20_body_5" connectable="0" parent="lbf_n20" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="relationships according to" vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="150.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n20_body_6" connectable="0" parent="lbf_n20" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="the proposed UML metamodels." vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="172.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ume" parent="layer_representation" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.055;strokeWidth=1.8;html=0;fontSize=20;fontStyle=1;align=center;verticalAlign=top;whiteSpace=wrap;spacing=0;spacingTop=29.5;spacingLeft=24;spacingRight=24;overflow=visible;collapsible=0;recursiveResize=0;" value="Extracted UML Model Elements (UME)" vertex="1">
+          <mxGeometry height="224" width="500" x="762" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="ume_body_1" connectable="0" parent="ume" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="UCM: ObjectTag, triggers, alternative flows," vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="62.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ume_body_2" connectable="0" parent="ume" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="include and extend relationships" vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="84.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ume_body_3" connectable="0" parent="ume" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="CM: classes, attributes, methods, associations" vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="106.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ume_body_4" connectable="0" parent="ume" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="SM: lifelines, messages, frames, order" vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="128.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ume_body_5" connectable="0" parent="ume" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="AM: actions and decision nodes" vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="150.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ume_body_6" connectable="0" parent="ume" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="STM: states, transitions, events" vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="172.5" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_correspondence" connectable="0" parent="1" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=0;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="240" width="1288" x="16" y="707" as="geometry" />
+        </mxCell>
+        <mxCell id="header_correspondence" connectable="0" parent="layer_correspondence" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=0;strokeWidth=2;html=0;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=8;" value="3. Correspondence&#xa;Layer" vertex="1">
+          <mxGeometry height="240" width="190" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n21" parent="layer_correspondence" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=1;arcSize=8;strokeWidth=1.8;html=0;fontSize=20;fontStyle=1;align=center;verticalAlign=top;whiteSpace=wrap;spacing=0;spacingTop=25.0;spacingLeft=24;spacingRight=24;overflow=visible;collapsible=0;recursiveResize=0;" value="Match Cross-Model Relations" vertex="1">
+          <mxGeometry height="193" width="456" x="218" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n21_body_1" connectable="0" parent="lbf_n21" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Use Python to map UME according to" vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n21_body_2" connectable="0" parent="lbf_n21" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="the Comprehensive Metamodel (CMM)." vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n21_body_3" connectable="0" parent="lbf_n21" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Identify structural and semantic relations" vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n21_body_4" connectable="0" parent="lbf_n21" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="among corresponding elements" vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n21_body_5" connectable="0" parent="lbf_n21" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="across the five UML model types." vertex="1">
+          <mxGeometry height="22" width="392" x="32" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="mcr" parent="layer_correspondence" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.055;strokeWidth=1.8;html=0;fontSize=20;fontStyle=1;align=center;verticalAlign=top;whiteSpace=wrap;spacing=0;spacingTop=13.0;spacingLeft=24;spacingRight=24;overflow=visible;collapsible=0;recursiveResize=0;" value="Model Elements and&#xa;Cross-Model Relations (MCR)" vertex="1">
+          <mxGeometry height="193" width="500" x="762" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="mcr_body_1" connectable="0" parent="mcr" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="UME with available cross-model links:" vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="mcr_body_2" connectable="0" parent="mcr" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="ObjectTag to class / lifeline" vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="mcr_body_3" connectable="0" parent="mcr" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Trigger to message / state event" vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="mcr_body_4" connectable="0" parent="mcr" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Alternative flow to decision node" vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="mcr_body_5" connectable="0" parent="mcr" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="include / extend to sequence frames" vertex="1">
+          <mxGeometry height="22" width="427" x="36.5" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_checking" connectable="0" parent="1" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=0;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="315" width="1288" x="16" y="961" as="geometry" />
+        </mxCell>
+        <mxCell id="header_checking" connectable="0" parent="layer_checking" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=0;strokeWidth=2;html=0;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=8;" value="4. Consistency&#xa;Checking Layer" vertex="1">
+          <mxGeometry height="315" width="190" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n22" parent="layer_checking" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=1;arcSize=8;strokeWidth=1.8;html=0;fontSize=20;fontStyle=1;align=center;verticalAlign=top;whiteSpace=wrap;spacing=0;spacingTop=18.5;spacingLeft=24;spacingRight=24;overflow=visible;collapsible=0;recursiveResize=0;" value="Check Consistency with Python" vertex="1">
+          <mxGeometry height="268" width="1044" x="218" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n22_body_1" connectable="0" parent="lbf_n22" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Evaluate MCR against the defined rules, previously validated using Alloy." vertex="1">
+          <mxGeometry height="22" width="980" x="32" y="51.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n22_body_2" connectable="0" parent="lbf_n22" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="R1  Require each tagged object to be an instance of a class in CM." vertex="1">
+          <mxGeometry height="22" width="980" x="32" y="73.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n22_body_3" connectable="0" parent="lbf_n22" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="R2  Require each tagged object as a lifeline in the SM of its use case." vertex="1">
+          <mxGeometry height="22" width="980" x="32" y="95.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n22_body_4" connectable="0" parent="lbf_n22" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="R3  Require each use case trigger to be the first message in its corresponding SM." vertex="1">
+          <mxGeometry height="22" width="980" x="32" y="117.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n22_body_5" connectable="0" parent="lbf_n22" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="R4  Check that an alternative flow has a decision node in the corresponding AM." vertex="1">
+          <mxGeometry height="22" width="980" x="32" y="139.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n22_body_6" connectable="0" parent="lbf_n22" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="R5  Check that include uses a ref frame to the included use case&#39;s SM." vertex="1">
+          <mxGeometry height="22" width="980" x="32" y="161.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n22_body_7" connectable="0" parent="lbf_n22" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="R6  Check that extend uses a ref to the extending use case&#39;s SM, nested in opt, alt, or break." vertex="1">
+          <mxGeometry height="22" width="980" x="32" y="183.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n22_body_8" connectable="0" parent="lbf_n22" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="R7  If a tagged object&#39;s class owns an STM, require the trigger as an event in at least one associated STM." vertex="1">
+          <mxGeometry height="22" width="980" x="32" y="205.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n22_body_9" connectable="0" parent="lbf_n22" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Mandatory: R1-R3, R7. Recommended: R4-R6." vertex="1">
+          <mxGeometry height="22" width="980" x="32" y="227.5" as="geometry" />
+        </mxCell>
+        <mxCell id="layer_reporting" connectable="0" parent="1" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=0;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="145" width="1288" x="16" y="1290" as="geometry" />
+        </mxCell>
+        <mxCell id="header_reporting" connectable="0" parent="layer_reporting" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;rounded=0;strokeWidth=2;html=0;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=8;" value="5. Reporting&#xa;Layer" vertex="1">
+          <mxGeometry height="145" width="190" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n23" parent="layer_reporting" style="fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;shadow=0;glass=0;opacity=100;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.055;strokeWidth=1.8;html=0;fontSize=20;fontStyle=1;align=center;verticalAlign=top;whiteSpace=wrap;spacing=0;spacingTop=11.5;spacingLeft=24;spacingRight=24;overflow=visible;collapsible=0;recursiveResize=0;" value="Consistency Report (CR)" vertex="1">
+          <mxGeometry height="100" width="1044" x="218" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n23_body_1" connectable="0" parent="lbf_n23" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Consistency status; violated rule identifiers; explanations of detected inconsistencies." vertex="1">
+          <mxGeometry height="22" width="911.16" x="66.42" y="44.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_n23_body_2" connectable="0" parent="lbf_n23" style="shape=text;html=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=0;overflow=visible;resizable=1;editable=1;" value="Report &quot;No violation detected&quot; for checks without detected inconsistencies." vertex="1">
+          <mxGeometry height="22" width="911.16" x="66.42" y="66.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_e6" edge="1" parent="1" source="lbf_n18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=9;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.21839080459770116;exitY=1;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=1;" target="lbf_n19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_e7a" edge="1" parent="1" source="lbf_n19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=9;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;" target="xmi" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_e7b" edge="1" parent="1" source="xmi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=9;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=1;" target="lbf_n20" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1028" y="420" />
+              <mxPoint x="462" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbf_e8a" edge="1" parent="1" source="lbf_n20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=9;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;" target="ume" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_e8b" edge="1" parent="1" source="ume" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=9;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=1;" target="lbf_n21" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1028" y="700" />
+              <mxPoint x="462" y="700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbf_e9a" edge="1" parent="1" source="lbf_n21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=9;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;" target="mcr" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbf_e9b" edge="1" parent="1" source="mcr" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=9;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=1;" target="lbf_n22" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1028" y="954" />
+              <mxPoint x="756" y="954" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbf_e10" edge="1" parent="1" source="lbf_n22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=0;html=0;strokeColor=#000000;strokeWidth=1.8;startArrow=none;endArrow=block;endFill=1;endSize=9;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=1;" target="lbf_n23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,271 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT" compressed="false">
+  <diagram id="mcet-implementation" name="MCeT - Method Implementation">
+    <mxGraphModel dx="3552" dy="2097" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1768" pageHeight="1344" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-17" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="1469" width="2028" x="12" y="2" as="geometry" />
+        </mxCell>
+        <mxCell id="input_frame" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=0;strokeWidth=1.3;pointerEvents=0;" value="" vertex="1">
+          <mxGeometry height="208" width="2028" as="geometry" />
+        </mxCell>
+        <mxCell id="input_header" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=0;strokeWidth=1.3;align=left;spacing=0;spacingLeft=12;spacingRight=5;fontStyle=1;fontSize=19;" value="&lt;div style=&quot;font-family:Arial;font-size:19px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;1. Input Layer&lt;/div&gt;" vertex="1">
+          <mxGeometry height="208" width="190" as="geometry" />
+        </mxCell>
+        <mxCell id="repr_frame" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=0;strokeWidth=1.3;pointerEvents=0;" value="" vertex="1">
+          <mxGeometry height="286" width="2028" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="repr_header" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=0;strokeWidth=1.3;align=left;spacing=0;spacingLeft=12;spacingRight=5;fontStyle=1;fontSize=19;" value="&lt;div style=&quot;font-family:Arial;font-size:19px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;2. Representation&lt;br&gt;Layer&lt;br&gt;(MCeT-A)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="286" width="190" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="atomic_frame" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=0;strokeWidth=1.3;pointerEvents=0;" value="" vertex="1">
+          <mxGeometry height="449" width="2028" y="539" as="geometry" />
+        </mxCell>
+        <mxCell id="atomic_header" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=0;strokeWidth=1.3;align=left;spacing=0;spacingLeft=12;spacingRight=5;fontStyle=1;fontSize=19;" value="&lt;div style=&quot;font-family:Arial;font-size:19px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;3. Atomic&lt;br&gt;Checking Layer&lt;br&gt;(MCeT-A)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="449" width="190" y="539" as="geometry" />
+        </mxCell>
+        <mxCell id="cross_frame" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=0;strokeWidth=1.3;pointerEvents=0;" value="" vertex="1">
+          <mxGeometry height="250" width="2028" y="1018" as="geometry" />
+        </mxCell>
+        <mxCell id="cross_header" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=0;strokeWidth=1.3;align=left;spacing=0;spacingLeft=12;spacingRight=5;fontStyle=1;fontSize=19;" value="&lt;div style=&quot;font-family:Arial;font-size:19px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;4. Higher-Authority&lt;br&gt;Cross-Check&lt;br&gt;Layer (MCeT-X)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="250" width="190" y="1018" as="geometry" />
+        </mxCell>
+        <mxCell id="report_frame" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=0;strokeWidth=1.3;pointerEvents=0;" value="" vertex="1">
+          <mxGeometry height="170" width="2028" y="1299" as="geometry" />
+        </mxCell>
+        <mxCell id="report_header" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=0;strokeWidth=1.3;align=left;spacing=0;spacingLeft=12;spacingRight=5;fontStyle=1;fontSize=19;" value="&lt;div style=&quot;font-family:Arial;font-size:19px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;5. Reporting Layer&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="190" y="1299" as="geometry" />
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-1" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="rt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="pair">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rt" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Requirements Text (RT)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Natural-language requirements&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="360" x="683" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-2" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="sd" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="pair">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sd" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;UML Sequence Diagram (SD)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;PlantUML source code&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="420" x="1252" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-3" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="pair" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="h_context">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1130" y="218" />
+              <mxPoint x="448" y="218" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-4" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="pair" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="r_context">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1130" y="218" />
+              <mxPoint x="1744" y="218" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-5" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="pair" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="d_context">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pair" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Original Input Pair (RT + SD)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="410" x="925" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="h_context" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;RT + SD&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Full input; no atom extraction&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="370" x="263" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-6" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="d_context" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="da_extract">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d_context" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;RT + SD&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Original input pair&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="370" x="945" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="r_context" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;RT + SD&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Original input pair&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="370" x="1559" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="da_extract" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=1;arcSize=12;strokeWidth=2;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Diagram-Atom Extraction&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Parse SD; extract each message&lt;br&gt;and its participants.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76" width="410" x="925" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="da" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Diagram-Atoms (DA)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Message and two participants&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="410" x="925" y="443" as="geometry" />
+        </mxCell>
+        <mxCell id="ra_extract" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=mxgraph.flowchart.predefined_process;strokeWidth=2.2;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;P-3: Requirement-Atom Extraction&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Split RT into self-contained requirements;&lt;br&gt;at most one action; one LLM call.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76" width="487" x="1501" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="ra" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Requirement-Atoms (RA)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;At most one action per atom&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="410" x="1539" y="443" as="geometry" />
+        </mxCell>
+        <mxCell id="h_check" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=mxgraph.flowchart.predefined_process;strokeWidth=2.2;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;P-1: Holistic Check&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Compare the full RT and SD.&lt;br&gt;Assess accuracy and completeness.&lt;br&gt;Run 5 LLM calls per input pair.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="430" x="233" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="h_responses" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Holistic Response Sets (HRS)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;5 issue lists for the input pair&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="430" x="233" y="669" as="geometry" />
+        </mxCell>
+        <mxCell id="h_vote" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=mxgraph.flowchart.predefined_process;strokeWidth=2.2;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;LLM Voting Aggregation&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Use one LLM call to match equivalent issues.&lt;br&gt;Retain issues seen in at least 3/5 responses.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="512" x="194" y="763" as="geometry" />
+        </mxCell>
+        <mxCell id="h_issues" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Holistic Issues (HI)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Voted accuracy and completeness issues;&lt;br&gt;issue description and localization&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="430" x="233" y="893" as="geometry" />
+        </mxCell>
+        <mxCell id="d_check" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=mxgraph.flowchart.predefined_process;strokeWidth=2.2;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;P-2: Diagram-Atom Check&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Check each DA against RT using full SD.&lt;br&gt;Assess message, participants, direction, context.&lt;br&gt;Run 5 LLM calls per DA.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="537" x="860" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="d_responses" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;DA Response Sets (DRS)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;5 issue lists per DA&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="430" x="915" y="677" as="geometry" />
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-12" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="d_vote" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="d_issues">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d_vote" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=mxgraph.flowchart.predefined_process;strokeWidth=2.2;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;LLM Voting Aggregation&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Use one LLM call to match equivalent issues.&lt;br&gt;Retain issues seen in at least 3/5 responses.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="487" x="887" y="763" as="geometry" />
+        </mxCell>
+        <mxCell id="d_issues" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Diagram-Atom Issues (DAI)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Voted accuracy and completeness issues;&lt;br&gt;issue description and localization&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="430" x="915" y="892" as="geometry" />
+        </mxCell>
+        <mxCell id="r_check" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=mxgraph.flowchart.predefined_process;strokeWidth=2.2;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;P-4: Requirement-Atom Check&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Check each RA against the full SD.&lt;br&gt;Assess accuracy and completeness.&lt;br&gt;Run 5 LLM calls per RA.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="430" x="1529" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="r_responses" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;RA Response Sets (RRS)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;5 issue lists per RA&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="430" x="1529" y="669" as="geometry" />
+        </mxCell>
+        <mxCell id="r_vote" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=mxgraph.flowchart.predefined_process;strokeWidth=2.2;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;LLM Voting Aggregation&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Use one LLM call to match equivalent issues.&lt;br&gt;Retain issues seen in at least 3/5 responses.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="487" x="1500" y="763" as="geometry" />
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-13" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="r_issues" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="merge">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1998" y="931" />
+              <mxPoint x="1998" y="1345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-16" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="r_issues" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="identify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_issues" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Requirement-Atom Issues (RAI)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Voted accuracy and completeness issues;&lt;br&gt;issue description and localization&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="430" x="1529" y="892" as="geometry" />
+        </mxCell>
+        <mxCell id="h_cross" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=mxgraph.flowchart.predefined_process;strokeWidth=2.2;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Holistic Cross-Check&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Compare HI against CRA.&lt;br&gt;Discard conflicting issues;&lt;br&gt;retain non-conflicting issues.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="320" x="288" y="1034" as="geometry" />
+        </mxCell>
+        <mxCell id="d_cross" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=mxgraph.flowchart.predefined_process;strokeWidth=2.2;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Diagram-Atom Cross-Check&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Compare DAI against CRA.&lt;br&gt;Discard conflicting issues;&lt;br&gt;retain non-conflicting issues.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="398" x="931" y="1034" as="geometry" />
+        </mxCell>
+        <mxCell id="cra_ref" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Correct&lt;br&gt;Requirement-&lt;br&gt;Atoms (CRA)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Same data&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="170" x="691" y="1034" as="geometry" />
+        </mxCell>
+        <mxCell id="identify" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=1;arcSize=12;strokeWidth=2;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Identify Correct RAs&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Select RAs with no issue&lt;br&gt;reported by the RA check.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="300" x="1594" y="1034" as="geometry" />
+        </mxCell>
+        <mxCell id="cra" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Correct Requirement-Atoms&lt;br&gt;(CRA)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Higher-authority reference&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="370" x="1559" y="1172" as="geometry" />
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-14" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="chi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="merge">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="448" y="1288" />
+              <mxPoint x="1130" y="1288" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="chi" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Cross-Checked Holistic Issues&lt;br&gt;(CHI)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Retained HI&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="430" x="233" y="1172" as="geometry" />
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-15" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="cdi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="merge">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cdi" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Cross-Checked Diagram-Atom&lt;br&gt;Issues (CDI)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Retained DAI&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="430" x="915" y="1173" as="geometry" />
+        </mxCell>
+        <mxCell id="merge" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;rounded=1;arcSize=12;strokeWidth=2;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Combine Cross-Checked Issues&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Combine CHI, CDI, and unchanged RAI.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="590" x="835" y="1315" as="geometry" />
+        </mxCell>
+        <mxCell id="final" parent="e4f-C19s9ehWgi-2zRzK-17" style="html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=5;glass=0;shadow=0;fontFamily=Arial;fontColor=#000000;fillColor=#FFFFFF;strokeColor=#000000;gradientColor=none;fontSize=20;shape=parallelogram;perimeter=parallelogramPerimeter;size=0.10;strokeWidth=2;rounded=0;" value="&lt;div style=&quot;font-family:Arial;font-size:20px;line-height:1.12;font-weight:bold;color:#000000;&quot;&gt;Combined Cross-Checked Issues (CCI)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:17px;line-height:1.12;color:#000000;margin-top:3px;&quot;&gt;Final issue list&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="590" x="835" y="1397" as="geometry" />
+        </mxCell>
+        <mxCell id="e_h_bypass" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="h_context" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="h_check" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d_atom" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="da_extract" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="da" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d_check" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="da" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="d_check" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r_atom" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="ra_extract" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="ra" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r_check" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="ra" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="r_check" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_h_responses" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="h_check" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="h_responses" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_h_vote" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="h_responses" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="h_vote" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_h_issues" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="h_vote" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="h_issues" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d_responses" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="d_check" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="d_responses" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d_vote" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="d_responses" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="d_vote" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r_responses" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="r_check" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="r_responses" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r_vote" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="r_responses" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="r_vote" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r_issues" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="r_vote" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="r_issues" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_hi_cross" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="h_issues" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="h_cross" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dai_cross" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="d_issues" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="d_cross" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cra_h" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="cra_ref" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="h_cross" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cra_d" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="cra_ref" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="d_cross" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_identify_cra" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="identify" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="cra" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_h_cross_out" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="h_cross" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="chi" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d_cross_out" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="d_cross" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="cdi" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_final" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="merge" style="edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.8;fontColor=#000000;fontFamily=Arial;fontSize=16;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="final" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-9" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="r_context" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="r_check">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1998" y="275.5" />
+              <mxPoint x="1998" y="601" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-10" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="r_context" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="ra_extract">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4f-C19s9ehWgi-2zRzK-11" edge="1" parent="e4f-C19s9ehWgi-2zRzK-17" source="d_context" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#000000;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" target="d_check">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1417" y="275.5" />
+              <mxPoint x="1417" y="601" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
